@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_EVENT_STORE = {
-  "generated_at": "2026-11-27T20:30:42",
+  "generated_at": "2026-12-01T00:41:06",
   "companies": {
     "nvidia": {
       "name": "NVIDIA",
@@ -3113,6 +3113,36 @@ window.BAMBOO_LENS_EVENT_STORE = {
           "source_body": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own can get 30% off six-month Performance and Ultimate memberships in the Black Friday sale and a special seasonal offer through Amazon Fire TV Sticks. Plus, War Thunder gets a new look with NVIDIA DLSS 5 for Ultimate members and a Ready for Battle Pack reward is now available across all membership tiers. Rounding out the week, 12 new games join the GeForce NOW library . Behind every screenshot, helpful tip and play session is a gamer with a story. GeForce NOW Ambassadors share what keeps them playing. For Discord moderator Luna, a low-spec laptop was the start of lasting connections: “Without GFN, I might’ve not been able to meet certain close friends … It has extended to me being given the privilege to be a moderator of an ever-growing community that links people together and continues to allow friends or partners to play with each other, regardless of what they own at home.” After years helping moderate the community’s Reddit and Discord spaces, Hamza went from an aging laptop to cloud gaming across a TV, phone, tablet and desktop: “ I’m genuinely thankful not just for the technology that keeps me gaming effortlessly wherever I am, but for the amazing community and friendships I’ve built along the way, and I look forward to what the future holds for cloud gaming.” GeForce NOW kept new releases within reach for moderator Flacz , without needing frequent hardware upgrades: “GeForce NOW allowed me to enjoy games and adventures I’ve never imagined to be possible and it continues to be a part of my daily gaming experience till this day.” For creators such as Warwick , playing is only part of the picture: “GFN has allowed me to play the games I want, as soon as they come out. The support GFN has given me to create content for them and be partnered with them means the world and encourages me to get better each day.” Freedom to play and create resonates with Nads : “Being able to jump into my favorite games in an instant without worrying about downloads, storage limits or constant hardware upgrades feels like magic … Being able to play my game and stream on YouTube at the same time is something I never could have imagined before.” Nigiri21Sushi also turns to the cloud when games stretch a local PC: “As a gaming content-creator, my current PC sometimes struggles showcasing new-release games that are CPU/GPU-intensive … Hence, huge thank you to GFN for allowing me to produce fluid content via cloud-gaming.” For Marchief , demanding games on Steam Deck are the draw: “I’m thankful that GeForce NOW allows me to play the top AAA games on the Steam Deck … Having the power of an RTX 5080 in a handheld is just absolutely mindblowing.” Markys enjoys the comfort of the couch with his favorite game, World of Warcraft: Forever : “No high-end gaming PC needed, just my controller, my TV and the freedom to play wherever I want.”",
           "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/nvidia__20261126-204147__investor.nvidia.com_news_press-releases_default.aspx.html",
           "summary_error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+          "date": "2026-11-30",
+          "fetched_at": "20261201-003821",
+          "type": "官方候选",
+          "fact": "日期：2026-11-30；标题：NVIDIA Announces Expanded National Security and Export Controls Compliance Programs；来源：https://investor.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+          "action": "加入待研判队列",
+          "priority": "候选",
+          "sort_key": 20261130,
+          "source_url": "https://investor.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "source_excerpt": "",
+          "source_body": "",
+          "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/nvidia__20261201-003821__investor.nvidia.com_news_press-releases_default.aspx.html"
+        },
+        {
+          "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+          "date": "2026-11-30",
+          "fetched_at": "20261201-003821",
+          "type": "官方候选",
+          "fact": "日期：2026-11-30；标题：NVIDIA and Partners Power Israel’s AI Infrastructure Buildout；来源：https://investor.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+          "action": "加入待研判队列",
+          "priority": "候选",
+          "sort_key": 20261130,
+          "source_url": "https://investor.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "source_excerpt": "",
+          "source_body": "",
+          "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/nvidia__20261201-003821__investor.nvidia.com_news_press-releases_default.aspx.html"
         }
       ]
     },
@@ -7427,6 +7457,36 @@ window.BAMBOO_LENS_EVENT_STORE = {
           "source_excerpt": "",
           "source_body": "",
           "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/wus__20261120-192514__vip.stock.finance.sina.com.cn_corp_view_vCB_AllBulletin.php_Page_1_stockid_002463.html"
+        },
+        {
+          "title": "沪电股份：关于回购公司股份的进展公告",
+          "date": "2026-12-01",
+          "fetched_at": "20261201-003821",
+          "type": "官方候选",
+          "fact": "日期：2026-12-01；标题：沪电股份：关于回购公司股份的进展公告；来源：https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletin.php?Page=1&stockid=002463",
+          "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+          "action": "加入待研判队列",
+          "priority": "候选",
+          "sort_key": 20261201,
+          "source_url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletin.php?Page=1&stockid=002463",
+          "source_excerpt": "",
+          "source_body": "",
+          "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/wus__20261201-003821__vip.stock.finance.sina.com.cn_corp_view_vCB_AllBulletin.php_Page_1_stockid_002463.html"
+        },
+        {
+          "title": "沪电股份：2026年11月30日投资者关系活动记录表",
+          "date": "2026-11-30",
+          "fetched_at": "20261201-003821",
+          "type": "官方候选",
+          "fact": "日期：2026-11-30；标题：沪电股份：2026年11月30日投资者关系活动记录表；来源：https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletin.php?Page=1&stockid=002463",
+          "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+          "action": "加入待研判队列",
+          "priority": "候选",
+          "sort_key": 20261130,
+          "source_url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletin.php?Page=1&stockid=002463",
+          "source_excerpt": "",
+          "source_body": "",
+          "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/wus__20261201-003821__vip.stock.finance.sina.com.cn_corp_view_vCB_AllBulletin.php_Page_1_stockid_002463.html"
         }
       ]
     },
