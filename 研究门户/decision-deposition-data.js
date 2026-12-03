@@ -1,7 +1,7 @@
 window.BAMBOO_LENS_DECISION_DEPOSITION = {
-  "generated_at": "2026-12-02T09:49:21",
-  "source_event_store_at": "2026-12-02T09:49:21",
-  "source_decision_impact_at": "2026-12-02T09:49:21",
+  "generated_at": "2026-12-03T14:14:07",
+  "source_event_store_at": "2026-12-03T14:14:07",
+  "source_decision_impact_at": "2026-12-03T14:14:07",
   "items": [
     {
       "company": "fii",
