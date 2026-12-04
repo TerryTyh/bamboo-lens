@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_REVIEW_DRAFTS = {
-  "generated_at": "2026-12-03T14:14:07",
+  "generated_at": "2026-12-04T20:08:53",
   "summary": {
     "total": 14,
     "companies": 5,
