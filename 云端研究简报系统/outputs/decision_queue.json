@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T01:01:18",
-  "source_generated_at": "2026-12-08T01:01:18",
+  "generated_at": "2026-12-08T22:51:44",
+  "source_generated_at": "2026-12-08T22:51:43",
   "items": [
     {
       "company": "constellation",
@@ -1969,6 +1969,24 @@
       "company_name": "沪电股份",
       "source_type": "official_candidate",
       "stage": "待读原文",
+      "title": "沪电股份：2026年12月8日投资者关系活动记录表",
+      "date": "2026-12-8",
+      "type": "官方候选",
+      "priority": "候选",
+      "decision_action": "进入研判队列",
+      "why": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+      "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。",
+      "source_url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletin.php?Page=1&stockid=002463",
+      "source_doc": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/wus__20261208-224734__vip.stock.finance.sina.com.cn_corp_view_vCB_AllBulletin.php_Page_1_stockid_002463.html",
+      "event_index": null,
+      "sort_key": 20261208,
+      "score": 9
+    },
+    {
+      "company": "wus",
+      "company_name": "沪电股份",
+      "source_type": "official_candidate",
+      "stage": "待读原文",
       "title": "沪电股份：2026年12月3日投资者关系活动记录表",
       "date": "2026-12-3",
       "type": "官方候选",
@@ -2485,6 +2503,24 @@
       "event_index": 5,
       "sort_key": 20250911,
       "score": 9
+    },
+    {
+      "company": "nvidia",
+      "company_name": "NVIDIA",
+      "source_type": "official_candidate",
+      "stage": "待读原文",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "date": "2026-12-08",
+      "type": "官方候选",
+      "priority": "候选",
+      "decision_action": "进入研判队列",
+      "why": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+      "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。",
+      "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "source_doc": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/nvidia__20261208-224734__investor.nvidia.com_news_press-releases_default.aspx.html",
+      "event_index": null,
+      "sort_key": 20261208,
+      "score": 8
     },
     {
       "company": "nvidia",
@@ -3964,9 +4000,9 @@
     }
   ],
   "summary": {
-    "total": 220,
+    "total": 222,
     "formal_events": 89,
-    "official_candidates": 131,
+    "official_candidates": 133,
     "companies": 12
   }
 }

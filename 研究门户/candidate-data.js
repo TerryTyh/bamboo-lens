@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_CANDIDATES = {
-  "generated_at": "2026-12-08T01:00:26",
+  "generated_at": "2026-12-08T22:50:26",
   "companies": {
     "nvidia": [
       {
@@ -783,6 +783,30 @@ window.BAMBOO_LENS_CANDIDATES = {
         "review_score": 13,
         "review_reason": "这条候选已经完成原文研判，并沉淀为正式事件；不再作为待读候选重复出现。",
         "read_next": "可直接进入对应公司主页或事件详情阅读正式研判。"
+      },
+      {
+        "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+        "date": "2026-12-08",
+        "fetched_at": "20261208-224734",
+        "type": "官方候选",
+        "fact": "日期：2026-12-08；标题：Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA；原文内容：Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Perplexity’s agents run on NVIDIA GPUs in the cloud and, through Portable Computer, locally on NVIDIA DGX Spark, RTX Spark PCs and RTX GPUs, with NVIDIA Nemotron powering multi-model orchestration and the on-device agent. For enterprises, each layer ha…；来源：https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+        "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+        "action": "加入待研判队列",
+        "priority": "候选",
+        "sort_key": 20261208,
+        "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+        "source_excerpt": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Perplexity’s agents run on NVIDIA GPUs in the cloud and, through Portable Computer, locally on NVIDIA DGX Spark, RTX Spark PCs and RTX GPUs, with NVIDIA Nemotron powering multi-model orchestration and the on-device agent. For enterprises, each layer ha…",
+        "source_body": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Perplexity’s agents run on NVIDIA GPUs in the cloud and, through Portable Computer, locally on NVIDIA DGX Spark, RTX Spark PCs and RTX GPUs, with NVIDIA Nemotron powering multi-model orchestration and the on-device agent. For enterprises, each layer handles a distinct part of the job: generating answers, choosing where work runs and controlling what an agent can access. Orchestrating and running models at scale requires high-throughput, low-latency infrastructure across both the data center and the desktop. Perplexity uses NVIDIA technology for each: NVIDIA Nemotron powers key capabilities across Perplexity’s stack: Perplexity is a member of the Nemotron Coalition and a contributor to the upcoming NVIDIA Nemotron 4 model family , announced at NVIDIA GTC Washington, D.C. Also announced at the event, Perplexity is harnessing OpenShell secure runtime to enforce isolated sandbox execution and policy governance for Perplexity Portable Computer on Windows. OpenShell establishes strict boundaries around file-system and network access, ensuring agent interactions with enterprise systems remain secure, auditable and compliant. Following an internal pilot, which ran more than two million sessions averaging 15 agent actions each, teams across worldwide field operations, GeForce business planning, autonomous vehicle engineering and IT are using Perplexity Computer to turn multi-step research and reporting into automated workflows: Together, NVIDIA and Perplexity are advancing the Perplexity Computer — from Nemotron open models and the OpenShell secure runtime to running agents at scale on the NVIDIA accelerated computing platform. Read Perplexity’s customer story on how NVIDIA teams use Perplexity Enterprise, and explore OpenShell and NVIDIA Nemotron to build secure enterprise agents.",
+        "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/nvidia__20261208-224734__investor.nvidia.com_news_press-releases_default.aspx.html",
+        "summary_error": "HTTP Error 429: Too Many Requests",
+        "company": "nvidia",
+        "company_name": "NVIDIA",
+        "candidate_status": "archived",
+        "status_label": "先存档",
+        "review_lane": "低优先级",
+        "review_score": 3,
+        "review_reason": "当前信号不足以进入优先研判；先保存来源，避免把普通新闻包装成投资事件。",
+        "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。"
       },
       {
         "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
@@ -7971,6 +7995,29 @@ window.BAMBOO_LENS_CANDIDATES = {
         "review_score": 12,
         "review_reason": "标题中包含财报、展望、技术路线、客户合作或交易等投资相关信号，值得打开原文判断是否升级。",
         "read_next": "打开报告原文，提取收入、利润率、现金流、存货、应收和经营指引；不要只凭标题升级。"
+      },
+      {
+        "title": "沪电股份：2026年12月8日投资者关系活动记录表",
+        "date": "2026-12-8",
+        "fetched_at": "20261208-224734",
+        "type": "官方候选",
+        "fact": "日期：2026-12-8；标题：沪电股份：2026年12月8日投资者关系活动记录表；来源：https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletin.php?Page=1&stockid=002463",
+        "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+        "action": "加入待研判队列",
+        "priority": "候选",
+        "sort_key": 20261208,
+        "source_url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletin.php?Page=1&stockid=002463",
+        "source_excerpt": "",
+        "source_body": "",
+        "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/wus__20261208-224734__vip.stock.finance.sina.com.cn_corp_view_vCB_AllBulletin.php_Page_1_stockid_002463.html",
+        "company": "wus",
+        "company_name": "沪电股份",
+        "candidate_status": "pending",
+        "status_label": "待研判",
+        "review_lane": "优先阅读",
+        "review_score": 8,
+        "review_reason": "标题中包含财报、展望、技术路线、客户合作或交易等投资相关信号，值得打开原文判断是否升级。",
+        "read_next": "优先读问答记录里的客户需求、800G/1.6T、订单能见度、毛利率、现金流、存货和应收变化；够具体后再升级。"
       },
       {
         "title": "沪电股份：2026年12月3日投资者关系活动记录表",
