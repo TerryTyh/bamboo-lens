@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_EVENT_STORE = {
-  "generated_at": "2026-12-08T22:51:43",
+  "generated_at": "2026-12-10T01:58:08",
   "companies": {
     "nvidia": {
       "name": "NVIDIA",
