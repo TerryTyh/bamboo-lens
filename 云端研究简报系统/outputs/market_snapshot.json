@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:04:44Z",
+  "generated_at": "2026-12-12T04:51:23Z",
   "source": "https://query1.finance.yahoo.com/v7/finance/quote / https://query1.finance.yahoo.com/v8/finance/chart / https://hq.sinajs.cn/list=",
   "warnings": [
     "Yahoo quote fetch failed, falling back to chart API: HTTP Error 401: Unauthorized"
@@ -15,15 +15,15 @@
         "shortName": "NVIDIA Corporation",
         "exchange": "NasdaqGS",
         "currency": "USD",
-        "price": 125.57,
-        "previousClose": 150.57,
-        "change": -25.0,
-        "changePercent": -16.603573088928737,
+        "price": 127.53,
+        "previousClose": 138.81,
+        "change": -11.280000000000001,
+        "changePercent": -8.126215690512211,
         "marketCap": null,
-        "marketTime": 1796936400,
+        "marketTime": 1797022800,
         "display": {
-          "price": "US$125.57",
-          "changePercent": "-16.60%",
+          "price": "US$127.53",
+          "changePercent": "-8.13%",
           "marketCap": "暂无"
         }
       },
@@ -33,20 +33,20 @@
           "shortName": "NVIDIA Corporation",
           "exchange": "NasdaqGS",
           "currency": "USD",
-          "price": 125.57,
-          "previousClose": 150.57,
-          "change": -25.0,
-          "changePercent": -16.603573088928737,
+          "price": 127.53,
+          "previousClose": 138.81,
+          "change": -11.280000000000001,
+          "changePercent": -8.126215690512211,
           "marketCap": null,
-          "marketTime": 1796936400,
+          "marketTime": 1797022800,
           "display": {
-            "price": "US$125.57",
-            "changePercent": "-16.60%",
+            "price": "US$127.53",
+            "changePercent": "-8.13%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -59,15 +59,15 @@
         "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
         "exchange": "Taiwan",
         "currency": "TWD",
-        "price": 2025.0,
+        "price": 2010.0,
         "previousClose": 2140.0,
-        "change": -115.0,
-        "changePercent": -5.373831775700935,
+        "change": -130.0,
+        "changePercent": -6.074766355140187,
         "marketCap": null,
-        "marketTime": 1796964278,
+        "marketTime": 1796967003,
         "display": {
-          "price": "NT$2,025.00",
-          "changePercent": "-5.37%",
+          "price": "NT$2,010.00",
+          "changePercent": "-6.07%",
           "marketCap": "暂无"
         }
       },
@@ -77,15 +77,15 @@
           "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
           "exchange": "Taiwan",
           "currency": "TWD",
-          "price": 2025.0,
+          "price": 2010.0,
           "previousClose": 2140.0,
-          "change": -115.0,
-          "changePercent": -5.373831775700935,
+          "change": -130.0,
+          "changePercent": -6.074766355140187,
           "marketCap": null,
-          "marketTime": 1796964278,
+          "marketTime": 1796967003,
           "display": {
-            "price": "NT$2,025.00",
-            "changePercent": "-5.37%",
+            "price": "NT$2,010.00",
+            "changePercent": "-6.07%",
             "marketCap": "暂无"
           }
         },
@@ -94,20 +94,20 @@
           "shortName": "Taiwan Semiconductor Manufactur",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 324.26,
-          "previousClose": 376.05,
-          "change": -51.79000000000002,
-          "changePercent": -13.772104773301427,
+          "price": 330.97,
+          "previousClose": 358.41,
+          "change": -27.439999999999998,
+          "changePercent": -7.656036382913422,
           "marketCap": null,
-          "marketTime": 1796936402,
+          "marketTime": 1797022802,
           "display": {
-            "price": "US$324.26",
-            "changePercent": "-13.77%",
+            "price": "US$330.97",
+            "changePercent": "-7.66%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -120,15 +120,15 @@
         "shortName": "Microsoft Corporation",
         "exchange": "NasdaqGS",
         "currency": "USD",
-        "price": 441.6,
-        "previousClose": 467.11,
-        "change": -25.50999999999999,
-        "changePercent": -5.461240393055167,
+        "price": 439.91,
+        "previousClose": 450.0,
+        "change": -10.089999999999975,
+        "changePercent": -2.2422222222222166,
         "marketCap": null,
-        "marketTime": 1796936401,
+        "marketTime": 1797022801,
         "display": {
-          "price": "US$441.60",
-          "changePercent": "-5.46%",
+          "price": "US$439.91",
+          "changePercent": "-2.24%",
           "marketCap": "暂无"
         }
       },
@@ -138,20 +138,20 @@
           "shortName": "Microsoft Corporation",
           "exchange": "NasdaqGS",
           "currency": "USD",
-          "price": 441.6,
-          "previousClose": 467.11,
-          "change": -25.50999999999999,
-          "changePercent": -5.461240393055167,
+          "price": 439.91,
+          "previousClose": 450.0,
+          "change": -10.089999999999975,
+          "changePercent": -2.2422222222222166,
           "marketCap": null,
-          "marketTime": 1796936401,
+          "marketTime": 1797022801,
           "display": {
-            "price": "US$441.60",
-            "changePercent": "-5.46%",
+            "price": "US$439.91",
+            "changePercent": "-2.24%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -164,15 +164,15 @@
         "shortName": "BABA-W",
         "exchange": "HKSE",
         "currency": "HKD",
-        "price": 83.5,
+        "price": 84.4,
         "previousClose": 83.75,
-        "change": -0.25,
-        "changePercent": -0.2985074626865672,
+        "change": 0.6500000000000057,
+        "changePercent": 0.7761194029850814,
         "marketCap": null,
-        "marketTime": 1796961598,
+        "marketTime": 1796976515,
         "display": {
-          "price": "HK$83.50",
-          "changePercent": "-0.30%",
+          "price": "HK$84.40",
+          "changePercent": "+0.78%",
           "marketCap": "暂无"
         }
       },
@@ -182,15 +182,15 @@
           "shortName": "BABA-W",
           "exchange": "HKSE",
           "currency": "HKD",
-          "price": 83.5,
+          "price": 84.4,
           "previousClose": 83.75,
-          "change": -0.25,
-          "changePercent": -0.2985074626865672,
+          "change": 0.6500000000000057,
+          "changePercent": 0.7761194029850814,
           "marketCap": null,
-          "marketTime": 1796961598,
+          "marketTime": 1796976515,
           "display": {
-            "price": "HK$83.50",
-            "changePercent": "-0.30%",
+            "price": "HK$84.40",
+            "changePercent": "+0.78%",
             "marketCap": "暂无"
           }
         },
@@ -199,20 +199,20 @@
           "shortName": "Alibaba Group Holding Limited",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 85.29,
-          "previousClose": 87.26,
-          "change": -1.9699999999999989,
-          "changePercent": -2.25762090304836,
+          "price": 87.22,
+          "previousClose": 85.38,
+          "change": 1.8400000000000034,
+          "changePercent": 2.155071445303354,
           "marketCap": null,
-          "marketTime": 1796936532,
+          "marketTime": 1797022908,
           "display": {
-            "price": "US$85.29",
-            "changePercent": "-2.26%",
+            "price": "US$87.22",
+            "changePercent": "+2.16%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -225,15 +225,15 @@
         "shortName": "INOVANCE",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 54.68,
+        "price": 55.1,
         "previousClose": 53.9,
-        "change": 0.7800000000000011,
-        "changePercent": 1.4471243042671635,
+        "change": 1.2000000000000028,
+        "changePercent": 2.226345083487946,
         "marketCap": null,
-        "marketTime": 1796964523,
+        "marketTime": 1796972683,
         "display": {
-          "price": "¥54.68",
-          "changePercent": "+1.45%",
+          "price": "¥55.10",
+          "changePercent": "+2.23%",
           "marketCap": "暂无"
         }
       },
@@ -243,20 +243,20 @@
           "shortName": "INOVANCE",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 54.68,
+          "price": 55.1,
           "previousClose": 53.9,
-          "change": 0.7800000000000011,
-          "changePercent": 1.4471243042671635,
+          "change": 1.2000000000000028,
+          "changePercent": 2.226345083487946,
           "marketCap": null,
-          "marketTime": 1796964523,
+          "marketTime": 1796972683,
           "display": {
-            "price": "¥54.68",
-            "changePercent": "+1.45%",
+            "price": "¥55.10",
+            "changePercent": "+2.23%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -269,15 +269,15 @@
         "shortName": "GE Vernova Inc.",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 691.76,
-        "previousClose": 841.39,
-        "change": -149.63,
-        "changePercent": -17.783667502585008,
+        "price": 684.93,
+        "previousClose": 785.17,
+        "change": -100.24000000000001,
+        "changePercent": -12.766661996765032,
         "marketCap": null,
-        "marketTime": 1796936402,
+        "marketTime": 1797022802,
         "display": {
-          "price": "US$691.76",
-          "changePercent": "-17.78%",
+          "price": "US$684.93",
+          "changePercent": "-12.77%",
           "marketCap": "暂无"
         }
       },
@@ -287,20 +287,20 @@
           "shortName": "GE Vernova Inc.",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 691.76,
-          "previousClose": 841.39,
-          "change": -149.63,
-          "changePercent": -17.783667502585008,
+          "price": 684.93,
+          "previousClose": 785.17,
+          "change": -100.24000000000001,
+          "changePercent": -12.766661996765032,
           "marketCap": null,
-          "marketTime": 1796936402,
+          "marketTime": 1797022802,
           "display": {
-            "price": "US$691.76",
-            "changePercent": "-17.78%",
+            "price": "US$684.93",
+            "changePercent": "-12.77%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -313,15 +313,15 @@
         "shortName": "LXJM",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 43.83,
+        "price": 44.75,
         "previousClose": 46.93,
-        "change": -3.1000000000000014,
-        "changePercent": -6.6055827828681055,
+        "change": -2.1799999999999997,
+        "changePercent": -4.64521627956531,
         "marketCap": null,
-        "marketTime": 1796964573,
+        "marketTime": 1796972673,
         "display": {
-          "price": "¥43.83",
-          "changePercent": "-6.61%",
+          "price": "¥44.75",
+          "changePercent": "-4.65%",
           "marketCap": "暂无"
         }
       },
@@ -331,20 +331,20 @@
           "shortName": "LXJM",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 43.83,
+          "price": 44.75,
           "previousClose": 46.93,
-          "change": -3.1000000000000014,
-          "changePercent": -6.6055827828681055,
+          "change": -2.1799999999999997,
+          "changePercent": -4.64521627956531,
           "marketCap": null,
-          "marketTime": 1796964573,
+          "marketTime": 1796972673,
           "display": {
-            "price": "¥43.83",
-            "changePercent": "-6.61%",
+            "price": "¥44.75",
+            "changePercent": "-4.65%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -357,15 +357,15 @@
         "shortName": "Constellation Energy Corporatio",
         "exchange": "NasdaqGS",
         "currency": "USD",
-        "price": 233.16,
-        "previousClose": 263.5,
-        "change": -30.340000000000003,
-        "changePercent": -11.514231499051235,
+        "price": 225.93,
+        "previousClose": 248.05,
+        "change": -22.120000000000005,
+        "changePercent": -8.917556944164485,
         "marketCap": null,
-        "marketTime": 1796936401,
+        "marketTime": 1797022801,
         "display": {
-          "price": "US$233.16",
-          "changePercent": "-11.51%",
+          "price": "US$225.93",
+          "changePercent": "-8.92%",
           "marketCap": "暂无"
         }
       },
@@ -375,20 +375,20 @@
           "shortName": "Constellation Energy Corporatio",
           "exchange": "NasdaqGS",
           "currency": "USD",
-          "price": 233.16,
-          "previousClose": 263.5,
-          "change": -30.340000000000003,
-          "changePercent": -11.514231499051235,
+          "price": 225.93,
+          "previousClose": 248.05,
+          "change": -22.120000000000005,
+          "changePercent": -8.917556944164485,
           "marketCap": null,
-          "marketTime": 1796936401,
+          "marketTime": 1797022801,
           "display": {
-            "price": "US$233.16",
-            "changePercent": "-11.51%",
+            "price": "US$225.93",
+            "changePercent": "-8.92%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -401,15 +401,15 @@
         "shortName": "JCET GROUP CO LTD",
         "exchange": "Shanghai",
         "currency": "CNY",
-        "price": 54.89,
+        "price": 55.84,
         "previousClose": 56.86,
-        "change": -1.9699999999999989,
-        "changePercent": -3.464650017587054,
+        "change": -1.019999999999996,
+        "changePercent": -1.7938797045374533,
         "marketCap": null,
-        "marketTime": 1796959802,
+        "marketTime": 1796972402,
         "display": {
-          "price": "¥54.89",
-          "changePercent": "-3.46%",
+          "price": "¥55.84",
+          "changePercent": "-1.79%",
           "marketCap": "暂无"
         }
       },
@@ -419,20 +419,20 @@
           "shortName": "JCET GROUP CO LTD",
           "exchange": "Shanghai",
           "currency": "CNY",
-          "price": 54.89,
+          "price": 55.84,
           "previousClose": 56.86,
-          "change": -1.9699999999999989,
-          "changePercent": -3.464650017587054,
+          "change": -1.019999999999996,
+          "changePercent": -1.7938797045374533,
           "marketCap": null,
-          "marketTime": 1796959802,
+          "marketTime": 1796972402,
           "display": {
-            "price": "¥54.89",
-            "changePercent": "-3.46%",
+            "price": "¥55.84",
+            "changePercent": "-1.79%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -445,15 +445,15 @@
         "shortName": "NAURA",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 519.05,
+        "price": 521.99,
         "previousClose": 534.0,
-        "change": -14.950000000000045,
-        "changePercent": -2.7996254681648023,
+        "change": -12.009999999999991,
+        "changePercent": -2.2490636704119833,
         "marketCap": null,
-        "marketTime": 1796964573,
+        "marketTime": 1796972673,
         "display": {
-          "price": "¥519.05",
-          "changePercent": "-2.80%",
+          "price": "¥521.99",
+          "changePercent": "-2.25%",
           "marketCap": "暂无"
         }
       },
@@ -463,20 +463,20 @@
           "shortName": "NAURA",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 519.05,
+          "price": 521.99,
           "previousClose": 534.0,
-          "change": -14.950000000000045,
-          "changePercent": -2.7996254681648023,
+          "change": -12.009999999999991,
+          "changePercent": -2.2490636704119833,
           "marketCap": null,
-          "marketTime": 1796964573,
+          "marketTime": 1796972673,
           "display": {
-            "price": "¥519.05",
-            "changePercent": "-2.80%",
+            "price": "¥521.99",
+            "changePercent": "-2.25%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -489,15 +489,15 @@
         "shortName": "ADVANCED MICRO-FABRICATION EQUI",
         "exchange": "Shanghai",
         "currency": "CNY",
-        "price": 259.0,
+        "price": 261.68,
         "previousClose": 272.0,
-        "change": -13.0,
-        "changePercent": -4.779411764705882,
+        "change": -10.319999999999993,
+        "changePercent": -3.7941176470588207,
         "marketCap": null,
-        "marketTime": 1796959800,
+        "marketTime": 1796972400,
         "display": {
-          "price": "¥259.00",
-          "changePercent": "-4.78%",
+          "price": "¥261.68",
+          "changePercent": "-3.79%",
           "marketCap": "暂无"
         }
       },
@@ -507,20 +507,20 @@
           "shortName": "ADVANCED MICRO-FABRICATION EQUI",
           "exchange": "Shanghai",
           "currency": "CNY",
-          "price": 259.0,
+          "price": 261.68,
           "previousClose": 272.0,
-          "change": -13.0,
-          "changePercent": -4.779411764705882,
+          "change": -10.319999999999993,
+          "changePercent": -3.7941176470588207,
           "marketCap": null,
-          "marketTime": 1796959800,
+          "marketTime": 1796972400,
           "display": {
-            "price": "¥259.00",
-            "changePercent": "-4.78%",
+            "price": "¥261.68",
+            "changePercent": "-3.79%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -533,15 +533,15 @@
         "shortName": "ZHONGJI INNOLIGHT",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 404.33,
+        "price": 416.75,
         "previousClose": 409.6,
-        "change": -5.270000000000039,
-        "changePercent": -1.2866210937500093,
+        "change": 7.149999999999977,
+        "changePercent": 1.7456054687499944,
         "marketCap": null,
-        "marketTime": 1796964547,
+        "marketTime": 1796972647,
         "display": {
-          "price": "¥404.33",
-          "changePercent": "-1.29%",
+          "price": "¥416.75",
+          "changePercent": "+1.75%",
           "marketCap": "暂无"
         }
       },
@@ -551,20 +551,20 @@
           "shortName": "ZHONGJI INNOLIGHT",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 404.33,
+          "price": 416.75,
           "previousClose": 409.6,
-          "change": -5.270000000000039,
-          "changePercent": -1.2866210937500093,
+          "change": 7.149999999999977,
+          "changePercent": 1.7456054687499944,
           "marketCap": null,
-          "marketTime": 1796964547,
+          "marketTime": 1796972647,
           "display": {
-            "price": "¥404.33",
-            "changePercent": "-1.29%",
+            "price": "¥416.75",
+            "changePercent": "+1.75%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -577,15 +577,15 @@
         "shortName": "EOPTOLINK",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 176.83,
+        "price": 180.0,
         "previousClose": 180.63,
-        "change": -3.799999999999983,
-        "changePercent": -2.103747993135129,
+        "change": -0.6299999999999955,
+        "changePercent": -0.3487792725460862,
         "marketCap": null,
-        "marketTime": 1796964532,
+        "marketTime": 1796972692,
         "display": {
-          "price": "¥176.83",
-          "changePercent": "-2.10%",
+          "price": "¥180.00",
+          "changePercent": "-0.35%",
           "marketCap": "暂无"
         }
       },
@@ -595,20 +595,20 @@
           "shortName": "EOPTOLINK",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 176.83,
+          "price": 180.0,
           "previousClose": 180.63,
-          "change": -3.799999999999983,
-          "changePercent": -2.103747993135129,
+          "change": -0.6299999999999955,
+          "changePercent": -0.3487792725460862,
           "marketCap": null,
-          "marketTime": 1796964532,
+          "marketTime": 1796972692,
           "display": {
-            "price": "¥176.83",
-            "changePercent": "-2.10%",
+            "price": "¥180.00",
+            "changePercent": "-0.35%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -621,15 +621,15 @@
         "shortName": "SCC",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 218.54,
+        "price": 221.63,
         "previousClose": 222.52,
-        "change": -3.980000000000018,
-        "changePercent": -1.7886032716160425,
+        "change": -0.8900000000000148,
+        "changePercent": -0.3999640481754515,
         "marketCap": null,
-        "marketTime": 1796964570,
+        "marketTime": 1796972670,
         "display": {
-          "price": "¥218.54",
-          "changePercent": "-1.79%",
+          "price": "¥221.63",
+          "changePercent": "-0.40%",
           "marketCap": "暂无"
         }
       },
@@ -639,20 +639,20 @@
           "shortName": "SCC",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 218.54,
+          "price": 221.63,
           "previousClose": 222.52,
-          "change": -3.980000000000018,
-          "changePercent": -1.7886032716160425,
+          "change": -0.8900000000000148,
+          "changePercent": -0.3999640481754515,
           "marketCap": null,
-          "marketTime": 1796964570,
+          "marketTime": 1796972670,
           "display": {
-            "price": "¥218.54",
-            "changePercent": "-1.79%",
+            "price": "¥221.63",
+            "changePercent": "-0.40%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -665,15 +665,15 @@
         "shortName": "HDGF",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 76.7,
+        "price": 78.0,
         "previousClose": 77.98,
-        "change": -1.2800000000000011,
-        "changePercent": -1.641446524749937,
+        "change": 0.01999999999999602,
+        "changePercent": 0.025647601949212645,
         "marketCap": null,
-        "marketTime": 1796964525,
+        "marketTime": 1796972685,
         "display": {
-          "price": "¥76.70",
-          "changePercent": "-1.64%",
+          "price": "¥78.00",
+          "changePercent": "+0.03%",
           "marketCap": "暂无"
         }
       },
@@ -683,20 +683,20 @@
           "shortName": "HDGF",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 76.7,
+          "price": 78.0,
           "previousClose": 77.98,
-          "change": -1.2800000000000011,
-          "changePercent": -1.641446524749937,
+          "change": 0.01999999999999602,
+          "changePercent": 0.025647601949212645,
           "marketCap": null,
-          "marketTime": 1796964525,
+          "marketTime": 1796972685,
           "display": {
-            "price": "¥76.70",
-            "changePercent": "-1.64%",
+            "price": "¥78.00",
+            "changePercent": "+0.03%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -709,15 +709,15 @@
         "shortName": "FOXCONN INDUSTRIAL INTERNET CO ",
         "exchange": "Shanghai",
         "currency": "CNY",
-        "price": 36.0,
+        "price": 36.98,
         "previousClose": 38.28,
-        "change": -2.280000000000001,
-        "changePercent": -5.956112852664579,
+        "change": -1.3000000000000043,
+        "changePercent": -3.3960292580982347,
         "marketCap": null,
-        "marketTime": 1796959799,
+        "marketTime": 1796972402,
         "display": {
-          "price": "¥36.00",
-          "changePercent": "-5.96%",
+          "price": "¥36.98",
+          "changePercent": "-3.40%",
           "marketCap": "暂无"
         }
       },
@@ -727,20 +727,20 @@
           "shortName": "FOXCONN INDUSTRIAL INTERNET CO ",
           "exchange": "Shanghai",
           "currency": "CNY",
-          "price": 36.0,
+          "price": 36.98,
           "previousClose": 38.28,
-          "change": -2.280000000000001,
-          "changePercent": -5.956112852664579,
+          "change": -1.3000000000000043,
+          "changePercent": -3.3960292580982347,
           "marketCap": null,
-          "marketTime": 1796959799,
+          "marketTime": 1796972402,
           "display": {
-            "price": "¥36.00",
-            "changePercent": "-5.96%",
+            "price": "¥36.98",
+            "changePercent": "-3.40%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-11T05:04:44Z",
+      "updatedAt": "2026-12-12T04:51:23Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     }
