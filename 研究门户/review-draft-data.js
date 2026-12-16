@@ -1,13 +1,13 @@
 window.BAMBOO_LENS_REVIEW_DRAFTS = {
-  "generated_at": "2026-12-15T09:11:39",
+  "generated_at": "2026-12-16T05:26:32",
   "summary": {
     "total": 14,
-    "companies": 4,
-    "with_source_body": 7,
+    "companies": 3,
+    "with_source_body": 9,
     "suppressed_count": 0,
     "readiness_counts": {
-      "ready_for_deep_review": 7,
-      "needs_source": 7
+      "ready_for_deep_review": 9,
+      "needs_source": 5
     },
     "priority_batch": [
       {
@@ -88,6 +88,31 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
         }
       },
       {
+        "draft_id": "auto-nvidia-nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs",
+        "company": "nvidia",
+        "company_name": "NVIDIA",
+        "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+        "date": "2026-11-19",
+        "score": 10,
+        "readiness_score": 30,
+        "investment_signal_score": 21,
+        "readiness_lane": "ready_for_deep_review",
+        "readiness_label": "优先深读",
+        "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+        "promotion_blockers": [],
+        "source_url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+        "portal_doc": "./docs/review-drafts/auto-nvidia-nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs.md",
+        "has_source_body": true,
+        "company_page_writeback": {
+          "targets": [
+            "最新动态",
+            "当前结论",
+            "跟踪重点"
+          ],
+          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+        }
+      },
+      {
         "draft_id": "auto-nvidia-vera-delivers-the-best-of-both-worlds-highest-throughput-and-fastest-agents",
         "company": "nvidia",
         "company_name": "NVIDIA",
@@ -102,31 +127,6 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
         "promotion_blockers": [],
         "source_url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
         "portal_doc": "./docs/review-drafts/auto-nvidia-vera-delivers-the-best-of-both-worlds-highest-throughput-and-fastest-agents.md",
-        "has_source_body": true,
-        "company_page_writeback": {
-          "targets": [
-            "最新动态",
-            "当前结论",
-            "跟踪重点"
-          ],
-          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-        }
-      },
-      {
-        "draft_id": "auto-nvidia-ian-buck-kicks-off-nvidia-s-week-at-sc26-as-science-enters-the-age-of-agents",
-        "company": "nvidia",
-        "company_name": "NVIDIA",
-        "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
-        "date": "2026-11-17",
-        "score": 11,
-        "readiness_score": 28,
-        "investment_signal_score": 12,
-        "readiness_lane": "ready_for_deep_review",
-        "readiness_label": "优先深读",
-        "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
-        "promotion_blockers": [],
-        "source_url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
-        "portal_doc": "./docs/review-drafts/auto-nvidia-ian-buck-kicks-off-nvidia-s-week-at-sc26-as-science-enters-the-age-of-agents.md",
         "has_source_body": true,
         "company_page_writeback": {
           "targets": [
@@ -240,90 +240,6 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
       "source_url": "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/",
       "portal_doc": "./docs/review-drafts/auto-nvidia-ai-is-changing-how-semiconductor-fabs-work-and-engineers-are-moving-faster-because-of-it.md",
       "has_source_body": true,
-      "company_page_writeback": {
-        "targets": [
-          "最新动态",
-          "当前结论",
-          "跟踪重点"
-        ],
-        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-      }
-    },
-    "shennan::深南电路：2026年前三季度业绩预告": {
-      "draft_id": "auto-shennan-深南电路-2026年前三季度业绩预告",
-      "company": "shennan",
-      "company_name": "深南电路",
-      "title": "深南电路：2026年前三季度业绩预告",
-      "date": "2026-10-16",
-      "score": 14,
-      "readiness_score": 22,
-      "investment_signal_score": 10,
-      "readiness_lane": "needs_source",
-      "readiness_label": "待补正文",
-      "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-      "promotion_blockers": [
-        "还没有抓到足够正文",
-        "可读内容偏短"
-      ],
-      "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-      "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-2026年前三季度业绩预告.md",
-      "has_source_body": false,
-      "company_page_writeback": {
-        "targets": [
-          "最新动态",
-          "当前结论",
-          "跟踪重点"
-        ],
-        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-      }
-    },
-    "shennan::深南电路：关于2026年度向特定对象发行股票提交募集说明书(注册稿)等申请文件的提示性公告": {
-      "draft_id": "auto-shennan-深南电路-关于2026年度向特定对象发行股票提交募集说明书-注册稿-等申请文件的提示性公告",
-      "company": "shennan",
-      "company_name": "深南电路",
-      "title": "深南电路：关于2026年度向特定对象发行股票提交募集说明书(注册稿)等申请文件的提示性公告",
-      "date": "2026-10-16",
-      "score": 13,
-      "readiness_score": 21,
-      "investment_signal_score": 9,
-      "readiness_lane": "needs_source",
-      "readiness_label": "待补正文",
-      "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-      "promotion_blockers": [
-        "还没有抓到足够正文",
-        "可读内容偏短"
-      ],
-      "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-      "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-关于2026年度向特定对象发行股票提交募集说明书-注册稿-等申请文件的提示性公告.md",
-      "has_source_body": false,
-      "company_page_writeback": {
-        "targets": [
-          "最新动态",
-          "当前结论",
-          "跟踪重点"
-        ],
-        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-      }
-    },
-    "shennan::深南电路：2026年度向特定对象发行股票募集说明书(注册稿)": {
-      "draft_id": "auto-shennan-深南电路-2026年度向特定对象发行股票募集说明书-注册稿",
-      "company": "shennan",
-      "company_name": "深南电路",
-      "title": "深南电路：2026年度向特定对象发行股票募集说明书(注册稿)",
-      "date": "2026-10-16",
-      "score": 13,
-      "readiness_score": 21,
-      "investment_signal_score": 9,
-      "readiness_lane": "needs_source",
-      "readiness_label": "待补正文",
-      "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-      "promotion_blockers": [
-        "还没有抓到足够正文",
-        "可读内容偏短"
-      ],
-      "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-      "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-2026年度向特定对象发行股票募集说明书-注册稿.md",
-      "has_source_body": false,
       "company_page_writeback": {
         "targets": [
           "最新动态",
@@ -516,6 +432,84 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
         ],
         "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
       }
+    },
+    "nvidia::nvidia and partners power israel’s ai infrastructure buildout": {
+      "draft_id": "auto-nvidia-nvidia-and-partners-power-israel-s-ai-infrastructure-buildout",
+      "company": "nvidia",
+      "company_name": "NVIDIA",
+      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+      "date": "2026-11-30",
+      "score": 10,
+      "readiness_score": 13,
+      "investment_signal_score": 3,
+      "readiness_lane": "needs_source",
+      "readiness_label": "待补正文",
+      "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
+      "promotion_blockers": [
+        "还没有抓到足够正文",
+        "可读内容偏短"
+      ],
+      "source_url": "https://investor.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "portal_doc": "./docs/review-drafts/auto-nvidia-nvidia-and-partners-power-israel-s-ai-infrastructure-buildout.md",
+      "has_source_body": false,
+      "company_page_writeback": {
+        "targets": [
+          "最新动态",
+          "当前结论",
+          "跟踪重点"
+        ],
+        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+      }
+    },
+    "nvidia::nvidia and microsoft expand accelerated computing from azure to windows pcs": {
+      "draft_id": "auto-nvidia-nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs",
+      "company": "nvidia",
+      "company_name": "NVIDIA",
+      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+      "date": "2026-11-19",
+      "score": 10,
+      "readiness_score": 30,
+      "investment_signal_score": 21,
+      "readiness_lane": "ready_for_deep_review",
+      "readiness_label": "优先深读",
+      "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+      "promotion_blockers": [],
+      "source_url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+      "portal_doc": "./docs/review-drafts/auto-nvidia-nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs.md",
+      "has_source_body": true,
+      "company_page_writeback": {
+        "targets": [
+          "最新动态",
+          "当前结论",
+          "跟踪重点"
+        ],
+        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+      }
+    },
+    "nvidia::lambda boosts ai factory resiliency and efficiency with nvidia photonics": {
+      "draft_id": "auto-nvidia-lambda-boosts-ai-factory-resiliency-and-efficiency-with-nvidia-photonics",
+      "company": "nvidia",
+      "company_name": "NVIDIA",
+      "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
+      "date": "2026-11-16",
+      "score": 10,
+      "readiness_score": 27,
+      "investment_signal_score": 6,
+      "readiness_lane": "ready_for_deep_review",
+      "readiness_label": "优先深读",
+      "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+      "promotion_blockers": [],
+      "source_url": "https://blogs.nvidia.com/blog/lambda-photonics/",
+      "portal_doc": "./docs/review-drafts/auto-nvidia-lambda-boosts-ai-factory-resiliency-and-efficiency-with-nvidia-photonics.md",
+      "has_source_body": true,
+      "company_page_writeback": {
+        "targets": [
+          "最新动态",
+          "当前结论",
+          "跟踪重点"
+        ],
+        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+      }
     }
   },
   "companies": {
@@ -561,6 +555,31 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
         "promotion_blockers": [],
         "source_url": "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/",
         "portal_doc": "./docs/review-drafts/auto-nvidia-ai-is-changing-how-semiconductor-fabs-work-and-engineers-are-moving-faster-because-of-it.md",
+        "has_source_body": true,
+        "company_page_writeback": {
+          "targets": [
+            "最新动态",
+            "当前结论",
+            "跟踪重点"
+          ],
+          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+        }
+      },
+      {
+        "draft_id": "auto-nvidia-nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs",
+        "company": "nvidia",
+        "company_name": "NVIDIA",
+        "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+        "date": "2026-11-19",
+        "score": 10,
+        "readiness_score": 30,
+        "investment_signal_score": 21,
+        "readiness_lane": "ready_for_deep_review",
+        "readiness_label": "优先深读",
+        "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+        "promotion_blockers": [],
+        "source_url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+        "portal_doc": "./docs/review-drafts/auto-nvidia-nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs.md",
         "has_source_body": true,
         "company_page_writeback": {
           "targets": [
@@ -672,6 +691,31 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
         }
       },
       {
+        "draft_id": "auto-nvidia-lambda-boosts-ai-factory-resiliency-and-efficiency-with-nvidia-photonics",
+        "company": "nvidia",
+        "company_name": "NVIDIA",
+        "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
+        "date": "2026-11-16",
+        "score": 10,
+        "readiness_score": 27,
+        "investment_signal_score": 6,
+        "readiness_lane": "ready_for_deep_review",
+        "readiness_label": "优先深读",
+        "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+        "promotion_blockers": [],
+        "source_url": "https://blogs.nvidia.com/blog/lambda-photonics/",
+        "portal_doc": "./docs/review-drafts/auto-nvidia-lambda-boosts-ai-factory-resiliency-and-efficiency-with-nvidia-photonics.md",
+        "has_source_body": true,
+        "company_page_writeback": {
+          "targets": [
+            "最新动态",
+            "当前结论",
+            "跟踪重点"
+          ],
+          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+        }
+      },
+      {
         "draft_id": "auto-nvidia-nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
         "company": "nvidia",
         "company_name": "NVIDIA",
@@ -698,6 +742,34 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
             "估值模型"
           ],
           "guidance": "若原文包含收入、利润率、现金流、指引或管理层口径，正式事件入库后必须同步更新公司主页的财务地图和估值/动作判断。"
+        }
+      },
+      {
+        "draft_id": "auto-nvidia-nvidia-and-partners-power-israel-s-ai-infrastructure-buildout",
+        "company": "nvidia",
+        "company_name": "NVIDIA",
+        "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+        "date": "2026-11-30",
+        "score": 10,
+        "readiness_score": 13,
+        "investment_signal_score": 3,
+        "readiness_lane": "needs_source",
+        "readiness_label": "待补正文",
+        "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
+        "promotion_blockers": [
+          "还没有抓到足够正文",
+          "可读内容偏短"
+        ],
+        "source_url": "https://investor.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+        "portal_doc": "./docs/review-drafts/auto-nvidia-nvidia-and-partners-power-israel-s-ai-infrastructure-buildout.md",
+        "has_source_body": false,
+        "company_page_writeback": {
+          "targets": [
+            "最新动态",
+            "当前结论",
+            "跟踪重点"
+          ],
+          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
         }
       }
     ],
@@ -784,92 +856,6 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
             "估值模型"
           ],
           "guidance": "若原文包含收入、利润率、现金流、指引或管理层口径，正式事件入库后必须同步更新公司主页的财务地图和估值/动作判断。"
-        }
-      }
-    ],
-    "shennan": [
-      {
-        "draft_id": "auto-shennan-深南电路-2026年前三季度业绩预告",
-        "company": "shennan",
-        "company_name": "深南电路",
-        "title": "深南电路：2026年前三季度业绩预告",
-        "date": "2026-10-16",
-        "score": 14,
-        "readiness_score": 22,
-        "investment_signal_score": 10,
-        "readiness_lane": "needs_source",
-        "readiness_label": "待补正文",
-        "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-        "promotion_blockers": [
-          "还没有抓到足够正文",
-          "可读内容偏短"
-        ],
-        "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-        "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-2026年前三季度业绩预告.md",
-        "has_source_body": false,
-        "company_page_writeback": {
-          "targets": [
-            "最新动态",
-            "当前结论",
-            "跟踪重点"
-          ],
-          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-        }
-      },
-      {
-        "draft_id": "auto-shennan-深南电路-关于2026年度向特定对象发行股票提交募集说明书-注册稿-等申请文件的提示性公告",
-        "company": "shennan",
-        "company_name": "深南电路",
-        "title": "深南电路：关于2026年度向特定对象发行股票提交募集说明书(注册稿)等申请文件的提示性公告",
-        "date": "2026-10-16",
-        "score": 13,
-        "readiness_score": 21,
-        "investment_signal_score": 9,
-        "readiness_lane": "needs_source",
-        "readiness_label": "待补正文",
-        "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-        "promotion_blockers": [
-          "还没有抓到足够正文",
-          "可读内容偏短"
-        ],
-        "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-        "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-关于2026年度向特定对象发行股票提交募集说明书-注册稿-等申请文件的提示性公告.md",
-        "has_source_body": false,
-        "company_page_writeback": {
-          "targets": [
-            "最新动态",
-            "当前结论",
-            "跟踪重点"
-          ],
-          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-        }
-      },
-      {
-        "draft_id": "auto-shennan-深南电路-2026年度向特定对象发行股票募集说明书-注册稿",
-        "company": "shennan",
-        "company_name": "深南电路",
-        "title": "深南电路：2026年度向特定对象发行股票募集说明书(注册稿)",
-        "date": "2026-10-16",
-        "score": 13,
-        "readiness_score": 21,
-        "investment_signal_score": 9,
-        "readiness_lane": "needs_source",
-        "readiness_label": "待补正文",
-        "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-        "promotion_blockers": [
-          "还没有抓到足够正文",
-          "可读内容偏短"
-        ],
-        "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-        "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-2026年度向特定对象发行股票募集说明书-注册稿.md",
-        "has_source_body": false,
-        "company_page_writeback": {
-          "targets": [
-            "最新动态",
-            "当前结论",
-            "跟踪重点"
-          ],
-          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
         }
       }
     ],
@@ -984,6 +970,31 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
       }
     },
     {
+      "draft_id": "auto-nvidia-nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs",
+      "company": "nvidia",
+      "company_name": "NVIDIA",
+      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+      "date": "2026-11-19",
+      "score": 10,
+      "readiness_score": 30,
+      "investment_signal_score": 21,
+      "readiness_lane": "ready_for_deep_review",
+      "readiness_label": "优先深读",
+      "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+      "promotion_blockers": [],
+      "source_url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+      "portal_doc": "./docs/review-drafts/auto-nvidia-nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs.md",
+      "has_source_body": true,
+      "company_page_writeback": {
+        "targets": [
+          "最新动态",
+          "当前结论",
+          "跟踪重点"
+        ],
+        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+      }
+    },
+    {
       "draft_id": "auto-nvidia-vera-delivers-the-best-of-both-worlds-highest-throughput-and-fastest-agents",
       "company": "nvidia",
       "company_name": "NVIDIA",
@@ -1084,6 +1095,31 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
       }
     },
     {
+      "draft_id": "auto-nvidia-lambda-boosts-ai-factory-resiliency-and-efficiency-with-nvidia-photonics",
+      "company": "nvidia",
+      "company_name": "NVIDIA",
+      "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
+      "date": "2026-11-16",
+      "score": 10,
+      "readiness_score": 27,
+      "investment_signal_score": 6,
+      "readiness_lane": "ready_for_deep_review",
+      "readiness_label": "优先深读",
+      "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+      "promotion_blockers": [],
+      "source_url": "https://blogs.nvidia.com/blog/lambda-photonics/",
+      "portal_doc": "./docs/review-drafts/auto-nvidia-lambda-boosts-ai-factory-resiliency-and-efficiency-with-nvidia-photonics.md",
+      "has_source_body": true,
+      "company_page_writeback": {
+        "targets": [
+          "最新动态",
+          "当前结论",
+          "跟踪重点"
+        ],
+        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+      }
+    },
+    {
       "draft_id": "auto-tsmc-quarterly-results",
       "company": "tsmc",
       "company_name": "TSMC",
@@ -1142,90 +1178,6 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
       }
     },
     {
-      "draft_id": "auto-shennan-深南电路-2026年前三季度业绩预告",
-      "company": "shennan",
-      "company_name": "深南电路",
-      "title": "深南电路：2026年前三季度业绩预告",
-      "date": "2026-10-16",
-      "score": 14,
-      "readiness_score": 22,
-      "investment_signal_score": 10,
-      "readiness_lane": "needs_source",
-      "readiness_label": "待补正文",
-      "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-      "promotion_blockers": [
-        "还没有抓到足够正文",
-        "可读内容偏短"
-      ],
-      "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-      "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-2026年前三季度业绩预告.md",
-      "has_source_body": false,
-      "company_page_writeback": {
-        "targets": [
-          "最新动态",
-          "当前结论",
-          "跟踪重点"
-        ],
-        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-      }
-    },
-    {
-      "draft_id": "auto-shennan-深南电路-关于2026年度向特定对象发行股票提交募集说明书-注册稿-等申请文件的提示性公告",
-      "company": "shennan",
-      "company_name": "深南电路",
-      "title": "深南电路：关于2026年度向特定对象发行股票提交募集说明书(注册稿)等申请文件的提示性公告",
-      "date": "2026-10-16",
-      "score": 13,
-      "readiness_score": 21,
-      "investment_signal_score": 9,
-      "readiness_lane": "needs_source",
-      "readiness_label": "待补正文",
-      "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-      "promotion_blockers": [
-        "还没有抓到足够正文",
-        "可读内容偏短"
-      ],
-      "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-      "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-关于2026年度向特定对象发行股票提交募集说明书-注册稿-等申请文件的提示性公告.md",
-      "has_source_body": false,
-      "company_page_writeback": {
-        "targets": [
-          "最新动态",
-          "当前结论",
-          "跟踪重点"
-        ],
-        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-      }
-    },
-    {
-      "draft_id": "auto-shennan-深南电路-2026年度向特定对象发行股票募集说明书-注册稿",
-      "company": "shennan",
-      "company_name": "深南电路",
-      "title": "深南电路：2026年度向特定对象发行股票募集说明书(注册稿)",
-      "date": "2026-10-16",
-      "score": 13,
-      "readiness_score": 21,
-      "investment_signal_score": 9,
-      "readiness_lane": "needs_source",
-      "readiness_label": "待补正文",
-      "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
-      "promotion_blockers": [
-        "还没有抓到足够正文",
-        "可读内容偏短"
-      ],
-      "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
-      "portal_doc": "./docs/review-drafts/auto-shennan-深南电路-2026年度向特定对象发行股票募集说明书-注册稿.md",
-      "has_source_body": false,
-      "company_page_writeback": {
-        "targets": [
-          "最新动态",
-          "当前结论",
-          "跟踪重点"
-        ],
-        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
-      }
-    },
-    {
       "draft_id": "auto-nvidia-nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
       "company": "nvidia",
       "company_name": "NVIDIA",
@@ -1281,6 +1233,34 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
           "估值模型"
         ],
         "guidance": "若原文包含收入、利润率、现金流、指引或管理层口径，正式事件入库后必须同步更新公司主页的财务地图和估值/动作判断。"
+      }
+    },
+    {
+      "draft_id": "auto-nvidia-nvidia-and-partners-power-israel-s-ai-infrastructure-buildout",
+      "company": "nvidia",
+      "company_name": "NVIDIA",
+      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+      "date": "2026-11-30",
+      "score": 10,
+      "readiness_score": 13,
+      "investment_signal_score": 3,
+      "readiness_lane": "needs_source",
+      "readiness_label": "待补正文",
+      "review_batch_reason": "当前主要是标题或短事实，不适合直接进入正式事件。",
+      "promotion_blockers": [
+        "还没有抓到足够正文",
+        "可读内容偏短"
+      ],
+      "source_url": "https://investor.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "portal_doc": "./docs/review-drafts/auto-nvidia-nvidia-and-partners-power-israel-s-ai-infrastructure-buildout.md",
+      "has_source_body": false,
+      "company_page_writeback": {
+        "targets": [
+          "最新动态",
+          "当前结论",
+          "跟踪重点"
+        ],
+        "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
       }
     }
   ],
