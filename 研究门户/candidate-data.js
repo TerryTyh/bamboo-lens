@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_CANDIDATES = {
-  "generated_at": "2026-12-16T20:38:06",
+  "generated_at": "2026-12-17T17:29:21",
   "companies": {
     "nvidia": [
       {
@@ -4598,6 +4598,30 @@ window.BAMBOO_LENS_CANDIDATES = {
         "review_score": 13,
         "review_reason": "这条候选已经完成原文研判，并沉淀为正式事件；不再作为待读候选重复出现。",
         "read_next": "可直接进入对应公司主页或事件详情阅读正式研判。"
+      },
+      {
+        "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+        "date": "2026-12-17",
+        "fetched_at": "20261217-172618",
+        "type": "官方候选",
+        "fact": "日期：2026-12-17；标题：TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas；原文内容：[](https://pr.tsmc.com/english/news/3364#) Engineering Performance Optimization TWSE Market Observation Post System\") TSMC Education and Culture Foundation Investor Relations, Public Relations, ESG Contacts Engineering Performance Optimization TWSE Market Observation Post System\") TSMC Education and Culture Foundation Investor Relations, Public Relations, ESG Contacts [](https://pr.tsmc.com/english/news/3364#)Search…；来源：https://pr.tsmc.com/english/news/3364",
+        "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+        "action": "加入待研判队列",
+        "priority": "候选",
+        "sort_key": 20261217,
+        "source_url": "https://pr.tsmc.com/english/news/3364",
+        "source_excerpt": "[](https://pr.tsmc.com/english/news/3364#) Engineering Performance Optimization TWSE Market Observation Post System\") TSMC Education and Culture Foundation Investor Relations, Public Relations, ESG Contacts Engineering Performance Optimization TWSE Market Observation Post System\") TSMC Education and Culture Foundation Investor Relations, Public Relations, ESG Contacts [](https://pr.tsmc.com/english/news/3364#)Search…",
+        "source_body": "[](https://pr.tsmc.com/english/news/3364#) Engineering Performance Optimization TWSE Market Observation Post System\") TSMC Education and Culture Foundation Investor Relations, Public Relations, ESG Contacts Engineering Performance Optimization TWSE Market Observation Post System\") TSMC Education and Culture Foundation Investor Relations, Public Relations, ESG Contacts [](https://pr.tsmc.com/english/news/3364#)Search 5. TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas [](https://pr.tsmc.com/english/news/3364) TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas *Hsinchu, Taiwan, R.O.C., Dec. 17, 2026 —**TSMC (TWSE: 2330, NYSE: TSM) today announced its investment plan to build and operate an advanced semiconductor fab in Brazos County, Texas with the mutual understanding and commitment to support from the U.S. federal government, the State of Texas and local stakeholders. ​This facility will utilize TSMC’s 2-nanometer technology for semiconductor wafer fabrication, and directly create more than 2,000 high-tech professional jobs, and tens of thousands of construction jobs and indirect jobs. TSMC has initiated land purchases in Brazos County and has commenced off-site physical work via orders for customized semiconductor equipment and long-lead facility parts to multiple supply chain partners. TSMC’s total capital expenditure on this project is estimated to reach approximately US$22.6 billion. This additional U.S. facility is intended to enable TSMC to better support customers, while giving the Company the ability to attract global talent to its workforce. TSMC recognizes the vital importance of being a responsible corporate citizen. The Company is committed to maintaining open dialogue and working collaboratively with community leaders as the project progresses. In the United States, TSMC currently operates fabs in Camas, Washington, and Phoenix, Arizona, in addition to design centers in Austin, Texas, and San Jose, California. The Texas facility would be TSMC’s third manufacturing site in the United States. “Our expansion in Texas is a direct response to robust, structural market demand and the evolving needs of our customers, who count on us for the most advanced and reliable manufacturing platforms,” said TSMC Chairman and CEO, Dr. C.C. Wei. “As we scale our footprint, we are equally committed to growing alongside the local community and operating as a responsible environmental steward. Through significant investments in green manufacturing and local workforce development, we are ensuring that this historic investment delivers sustainable prosperity for Texas while empowering the innovators of tomorrow. We look forward to building lasting partnerships and contributing to the region’s long-term economic growth.” (Third-party quotes such as from our customers, the U.S. Department of Commerce, local government officials and stakeholders are included in the attached PDF file) Senior Vice President & Chief Financial Officer TSMC-Supply Online 360 The web-based portal for TSMC suppliers TSMC Education and Culture Foundation Copyright © Taiwan Semiconductor Manufacturing Company Limited 2010-2026, All Rights Reserved. You are now leaving our web site. The web site you wish to link to is owned or operated by an entity other than Taiwan Semiconductor Manufacturing Company, Ltd.. We do not control this third party web site. We are providing this link for your convenience only and we are not responsible for the availability of or the content located on or through this third party web site, the accuracy, completeness, timeliness, or legality of any information contained in this third party web site, and any opinions expressed therein, nor for any link contained in this third party web site. This third party web site is not investigated, monitored, or checked for accuracy, completeness, timeliness, or legality, by Taiwan Semiconductor Manufacturing Company, Ltd.. The link from our web site to this third party web site does not imply that we approve of, endorse, or recommend this third party web site. We expressly disclaim all warranties, express or implied, as to the accuracy, legality, reliability, timeliness, quality, or validity of any content on this third party web site.",
+        "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/tsmc__20261217-172618__pr.tsmc.com_english_latest-news.html",
+        "summary_error": "HTTP Error 429: Too Many Requests",
+        "company": "tsmc",
+        "company_name": "TSMC",
+        "candidate_status": "archived",
+        "status_label": "先存档",
+        "review_lane": "低优先级",
+        "review_score": 3,
+        "review_reason": "当前信号不足以进入优先研判；先保存来源，避免把普通新闻包装成投资事件。",
+        "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。"
       },
       {
         "title": "TSMC Celebrates Continued U.S. Expansion",

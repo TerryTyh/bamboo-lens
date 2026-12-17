@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T20:38:06",
-  "source_generated_at": "2026-12-16T20:38:06",
+  "generated_at": "2026-12-17T17:29:48",
+  "source_generated_at": "2026-12-17T17:29:48",
   "items": [
     {
       "company": "constellation",
@@ -2865,6 +2865,24 @@
       "score": 7
     },
     {
+      "company": "tsmc",
+      "company_name": "TSMC",
+      "source_type": "official_candidate",
+      "stage": "待读原文",
+      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+      "date": "2026-12-17",
+      "type": "官方候选",
+      "priority": "候选",
+      "decision_action": "进入研判队列",
+      "why": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+      "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。",
+      "source_url": "https://pr.tsmc.com/english/news/3364",
+      "source_doc": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/tsmc__20261217-172618__pr.tsmc.com_english_latest-news.html",
+      "event_index": null,
+      "sort_key": 20261217,
+      "score": 6
+    },
+    {
       "company": "nvidia",
       "company_name": "NVIDIA",
       "source_type": "official_candidate",
@@ -3964,9 +3982,9 @@
     }
   ],
   "summary": {
-    "total": 220,
+    "total": 221,
     "formal_events": 89,
-    "official_candidates": 131,
+    "official_candidates": 132,
     "companies": 12
   }
 }
