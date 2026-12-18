@@ -1,6 +1,6 @@
 window.BAMBOO_LENS_DECISION_QUEUE = {
-  "generated_at": "2026-12-17T17:29:48",
-  "source_generated_at": "2026-12-17T17:29:48",
+  "generated_at": "2026-12-18T17:08:48",
+  "source_generated_at": "2026-12-18T17:08:48",
   "items": [
     {
       "company": "constellation",

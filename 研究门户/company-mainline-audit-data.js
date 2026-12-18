@@ -1,6 +1,6 @@
 window.BAMBOO_LENS_COMPANY_MAINLINE_AUDIT = {
-  "generated_at": "2026-12-17T17:29:48",
-  "source_overrides_at": "2026-12-17T17:29:48",
+  "generated_at": "2026-12-18T17:08:49",
+  "source_overrides_at": "2026-12-18T17:08:49",
   "items": [
     {
       "company": "constellation",
