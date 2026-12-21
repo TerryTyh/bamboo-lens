@@ -1,6 +1,6 @@
 # 竹鉴自动化健康检查
 
-生成时间：2026-12-19T01:08:54+08:00
+生成时间：2026-12-22T04:37:51+08:00
 
 总体状态：健康
 
@@ -21,16 +21,16 @@
 
 ## 新鲜度
 
-- 阈值：90 小时
-- official_candidates：healthy，时间 2026-12-18T17:08:21+08:00，年龄 8.0h
-- event_store：healthy，时间 2026-12-18T17:08:48+08:00，年龄 8.0h
-- decision_queue：healthy，时间 2026-12-18T17:08:48+08:00，年龄 8.0h
-- company_page_overrides：healthy，时间 2026-12-18T17:08:49+08:00，年龄 8.0h
-- readability_audit：healthy，时间 2026-12-18T17:08:49+08:00，年龄 8.0h
-- mainline_audit：healthy，时间 2026-12-18T17:08:49+08:00，年龄 8.0h
-- market_snapshot：healthy，时间 2026-12-19T01:08:54+08:00，年龄 0.0h
-- daily_brief：healthy，时间 2026-12-19T00:00:00+08:00，年龄 1.1h
-- morning_brief：healthy，时间 2026-12-19T00:00:00+08:00，年龄 1.1h
+- 阈值：42 小时
+- official_candidates：healthy，时间 2026-12-21T20:37:44+08:00，年龄 8.0h
+- event_store：healthy，时间 2026-12-21T20:37:44+08:00，年龄 8.0h
+- decision_queue：healthy，时间 2026-12-21T20:37:45+08:00，年龄 8.0h
+- company_page_overrides：healthy，时间 2026-12-21T20:37:45+08:00，年龄 8.0h
+- readability_audit：healthy，时间 2026-12-21T20:37:45+08:00，年龄 8.0h
+- mainline_audit：healthy，时间 2026-12-21T20:37:45+08:00，年龄 8.0h
+- market_snapshot：healthy，时间 2026-12-22T04:37:51+08:00，年龄 0.0h
+- daily_brief：healthy，时间 2026-12-22T00:00:00+08:00，年龄 4.6h
+- morning_brief：healthy，时间 2026-12-22T00:00:00+08:00，年龄 4.6h
 
 ## 日报发送保护
 
