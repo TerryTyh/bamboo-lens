@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T20:37:45",
-  "source_generated_at": "2026-12-21T20:37:44",
+  "generated_at": "2026-12-22T18:34:48",
+  "source_generated_at": "2026-12-22T18:34:48",
   "items": [
     {
       "company": "constellation",
@@ -3459,42 +3459,6 @@
       "score": 6
     },
     {
-      "company": "nvidia",
-      "company_name": "NVIDIA",
-      "source_type": "official_candidate",
-      "stage": "待读原文",
-      "title": "Kazakhstan Expands Compute for Its AI Future",
-      "date": "2026-10-22",
-      "type": "官方候选",
-      "priority": "候选",
-      "decision_action": "进入研判队列",
-      "why": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
-      "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。",
-      "source_url": "https://blogs.nvidia.com/blog/kazakhstan-ai-compute-ecosystem/",
-      "source_doc": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/nvidia__20261023-160622__investor.nvidia.com_news_press-releases_default.aspx.html",
-      "event_index": null,
-      "sort_key": 20261022,
-      "score": 6
-    },
-    {
-      "company": "nvidia",
-      "company_name": "NVIDIA",
-      "source_type": "official_candidate",
-      "stage": "待读原文",
-      "title": "NVIDIA Unveils Minerva to Bring End-to-End Observability for AI Factories",
-      "date": "2026-10-22",
-      "type": "官方候选",
-      "priority": "候选",
-      "decision_action": "进入研判队列",
-      "why": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
-      "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。",
-      "source_url": "https://blogs.nvidia.com/blog/minerva-platform-infrastructure/",
-      "source_doc": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/nvidia__20261023-160622__investor.nvidia.com_news_press-releases_default.aspx.html",
-      "event_index": null,
-      "sort_key": 20261022,
-      "score": 6
-    },
-    {
       "company": "shennan",
       "company_name": "深南电路",
       "source_type": "official_candidate",
@@ -3856,9 +3820,9 @@
     }
   ],
   "summary": {
-    "total": 214,
+    "total": 212,
     "formal_events": 89,
-    "official_candidates": 125,
+    "official_candidates": 123,
     "companies": 12
   }
 }
