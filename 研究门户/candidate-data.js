@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_CANDIDATES = {
-  "generated_at": "2026-12-23T18:27:20",
+  "generated_at": "2026-12-24T18:07:39",
   "companies": {
     "nvidia": [
       {
