@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_MARKET_SNAPSHOT = {
-  "generated_at": "2026-12-24T18:07:45Z",
+  "generated_at": "2026-12-25T18:06:54Z",
   "source": "https://query1.finance.yahoo.com/v7/finance/quote / https://query1.finance.yahoo.com/v8/finance/chart / https://hq.sinajs.cn/list=",
   "warnings": [
     "Yahoo quote fetch failed, falling back to chart API: HTTP Error 401: Unauthorized"
@@ -46,7 +46,7 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -94,20 +94,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "Taiwan Semiconductor Manufactur",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 348.22,
+          "price": 348.11,
           "previousClose": 357.07,
-          "change": -8.849999999999966,
-          "changePercent": -2.4785056151454805,
+          "change": -8.95999999999998,
+          "changePercent": -2.5093118996275185,
           "marketCap": null,
-          "marketTime": 1798135200,
+          "marketTime": 1798135202,
           "display": {
-            "price": "US$348.22",
-            "changePercent": "-2.48%",
+            "price": "US$348.11",
+            "changePercent": "-2.51%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -151,7 +151,7 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -199,20 +199,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "Alibaba Group Holding Limited",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 85.275,
+          "price": 85.29,
           "previousClose": 83.58,
-          "change": 1.6950000000000074,
-          "changePercent": 2.02799712849965,
+          "change": 1.710000000000008,
+          "changePercent": 2.04594400574301,
           "marketCap": null,
-          "marketTime": 1798135193,
+          "marketTime": 1798135311,
           "display": {
-            "price": "US$85.28",
-            "changePercent": "+2.03%",
+            "price": "US$85.29",
+            "changePercent": "+2.05%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -225,15 +225,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "INOVANCE",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 60.22,
-        "previousClose": 56.62,
-        "change": 3.6000000000000014,
-        "changePercent": 6.358177322500885,
+        "price": 59.69,
+        "previousClose": 57.36,
+        "change": 2.3299999999999983,
+        "changePercent": 4.062064156206413,
         "marketCap": null,
-        "marketTime": 1798095874,
+        "marketTime": 1798182268,
         "display": {
-          "price": "¥60.22",
-          "changePercent": "+6.36%",
+          "price": "¥59.69",
+          "changePercent": "+4.06%",
           "marketCap": "暂无"
         }
       },
@@ -243,20 +243,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "INOVANCE",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 60.22,
-          "previousClose": 56.62,
-          "change": 3.6000000000000014,
-          "changePercent": 6.358177322500885,
+          "price": 59.69,
+          "previousClose": 57.36,
+          "change": 2.3299999999999983,
+          "changePercent": 4.062064156206413,
           "marketCap": null,
-          "marketTime": 1798095874,
+          "marketTime": 1798182268,
           "display": {
-            "price": "¥60.22",
-            "changePercent": "+6.36%",
+            "price": "¥59.69",
+            "changePercent": "+4.06%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -269,15 +269,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "GE Vernova Inc.",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 814.455,
+        "price": 813.74,
         "previousClose": 805.2,
-        "change": 9.254999999999995,
-        "changePercent": 1.1494038748137103,
+        "change": 8.539999999999964,
+        "changePercent": 1.060606060606056,
         "marketCap": null,
-        "marketTime": 1798135200,
+        "marketTime": 1798135202,
         "display": {
-          "price": "US$814.46",
-          "changePercent": "+1.15%",
+          "price": "US$813.74",
+          "changePercent": "+1.06%",
           "marketCap": "暂无"
         }
       },
@@ -287,20 +287,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "GE Vernova Inc.",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 814.455,
+          "price": 813.74,
           "previousClose": 805.2,
-          "change": 9.254999999999995,
-          "changePercent": 1.1494038748137103,
+          "change": 8.539999999999964,
+          "changePercent": 1.060606060606056,
           "marketCap": null,
-          "marketTime": 1798135200,
+          "marketTime": 1798135202,
           "display": {
-            "price": "US$814.46",
-            "changePercent": "+1.15%",
+            "price": "US$813.74",
+            "changePercent": "+1.06%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -313,15 +313,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "LXJM",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 48.53,
-        "previousClose": 49.0,
-        "change": -0.46999999999999886,
-        "changePercent": -0.9591836734693854,
+        "price": 47.06,
+        "previousClose": 49.79,
+        "change": -2.729999999999997,
+        "changePercent": -5.483028720626626,
         "marketCap": null,
-        "marketTime": 1798095843,
+        "marketTime": 1798182240,
         "display": {
-          "price": "¥48.53",
-          "changePercent": "-0.96%",
+          "price": "¥47.06",
+          "changePercent": "-5.48%",
           "marketCap": "暂无"
         }
       },
@@ -331,20 +331,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "LXJM",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 48.53,
-          "previousClose": 49.0,
-          "change": -0.46999999999999886,
-          "changePercent": -0.9591836734693854,
+          "price": 47.06,
+          "previousClose": 49.79,
+          "change": -2.729999999999997,
+          "changePercent": -5.483028720626626,
           "marketCap": null,
-          "marketTime": 1798095843,
+          "marketTime": 1798182240,
           "display": {
-            "price": "¥48.53",
-            "changePercent": "-0.96%",
+            "price": "¥47.06",
+            "changePercent": "-5.48%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -388,7 +388,7 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -401,15 +401,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "JCET GROUP CO LTD",
         "exchange": "Shanghai",
         "currency": "CNY",
-        "price": 50.64,
-        "previousClose": 54.77,
-        "change": -4.130000000000003,
-        "changePercent": -7.5406244294321745,
+        "price": 48.45,
+        "previousClose": 54.87,
+        "change": -6.419999999999995,
+        "changePercent": -11.700382722799334,
         "marketCap": null,
-        "marketTime": 1798095601,
+        "marketTime": 1798182001,
         "display": {
-          "price": "¥50.64",
-          "changePercent": "-7.54%",
+          "price": "¥48.45",
+          "changePercent": "-11.70%",
           "marketCap": "暂无"
         }
       },
@@ -419,20 +419,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "JCET GROUP CO LTD",
           "exchange": "Shanghai",
           "currency": "CNY",
-          "price": 50.64,
-          "previousClose": 54.77,
-          "change": -4.130000000000003,
-          "changePercent": -7.5406244294321745,
+          "price": 48.45,
+          "previousClose": 54.87,
+          "change": -6.419999999999995,
+          "changePercent": -11.700382722799334,
           "marketCap": null,
-          "marketTime": 1798095601,
+          "marketTime": 1798182001,
           "display": {
-            "price": "¥50.64",
-            "changePercent": "-7.54%",
+            "price": "¥48.45",
+            "changePercent": "-11.70%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -445,15 +445,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "NAURA",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 513.0,
-        "previousClose": 556.58,
-        "change": -43.58000000000004,
-        "changePercent": -7.829961550900147,
+        "price": 493.1,
+        "previousClose": 553.06,
+        "change": -59.95999999999992,
+        "changePercent": -10.84150001808121,
         "marketCap": null,
-        "marketTime": 1798095849,
+        "marketTime": 1798182297,
         "display": {
-          "price": "¥513.00",
-          "changePercent": "-7.83%",
+          "price": "¥493.10",
+          "changePercent": "-10.84%",
           "marketCap": "暂无"
         }
       },
@@ -463,20 +463,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "NAURA",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 513.0,
-          "previousClose": 556.58,
-          "change": -43.58000000000004,
-          "changePercent": -7.829961550900147,
+          "price": 493.1,
+          "previousClose": 553.06,
+          "change": -59.95999999999992,
+          "changePercent": -10.84150001808121,
           "marketCap": null,
-          "marketTime": 1798095849,
+          "marketTime": 1798182297,
           "display": {
-            "price": "¥513.00",
-            "changePercent": "-7.83%",
+            "price": "¥493.10",
+            "changePercent": "-10.84%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -489,15 +489,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "ADVANCED MICRO-FABRICATION EQUI",
         "exchange": "Shanghai",
         "currency": "CNY",
-        "price": 253.08,
-        "previousClose": 275.0,
-        "change": -21.919999999999987,
-        "changePercent": -7.970909090909087,
+        "price": 244.33,
+        "previousClose": 268.04,
+        "change": -23.710000000000008,
+        "changePercent": -8.845694672436952,
         "marketCap": null,
-        "marketTime": 1798095600,
+        "marketTime": 1798182000,
         "display": {
-          "price": "¥253.08",
-          "changePercent": "-7.97%",
+          "price": "¥244.33",
+          "changePercent": "-8.85%",
           "marketCap": "暂无"
         }
       },
@@ -507,20 +507,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "ADVANCED MICRO-FABRICATION EQUI",
           "exchange": "Shanghai",
           "currency": "CNY",
-          "price": 253.08,
-          "previousClose": 275.0,
-          "change": -21.919999999999987,
-          "changePercent": -7.970909090909087,
+          "price": 244.33,
+          "previousClose": 268.04,
+          "change": -23.710000000000008,
+          "changePercent": -8.845694672436952,
           "marketCap": null,
-          "marketTime": 1798095600,
+          "marketTime": 1798182000,
           "display": {
-            "price": "¥253.08",
-            "changePercent": "-7.97%",
+            "price": "¥244.33",
+            "changePercent": "-8.85%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -533,15 +533,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "ZHONGJI INNOLIGHT",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 377.6,
-        "previousClose": 452.0,
-        "change": -74.39999999999998,
-        "changePercent": -16.460176991150437,
+        "price": 361.74,
+        "previousClose": 445.58,
+        "change": -83.83999999999997,
+        "changePercent": -18.81592531083082,
         "marketCap": null,
-        "marketTime": 1798095844,
+        "marketTime": 1798182265,
         "display": {
-          "price": "¥377.60",
-          "changePercent": "-16.46%",
+          "price": "¥361.74",
+          "changePercent": "-18.82%",
           "marketCap": "暂无"
         }
       },
@@ -551,20 +551,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "ZHONGJI INNOLIGHT",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 377.6,
-          "previousClose": 452.0,
-          "change": -74.39999999999998,
-          "changePercent": -16.460176991150437,
+          "price": 361.74,
+          "previousClose": 445.58,
+          "change": -83.83999999999997,
+          "changePercent": -18.81592531083082,
           "marketCap": null,
-          "marketTime": 1798095844,
+          "marketTime": 1798182265,
           "display": {
-            "price": "¥377.60",
-            "changePercent": "-16.46%",
+            "price": "¥361.74",
+            "changePercent": "-18.82%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -577,15 +577,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "EOPTOLINK",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 161.8,
-        "previousClose": 197.49,
-        "change": -35.69,
-        "changePercent": -18.071801103853357,
+        "price": 156.36,
+        "previousClose": 195.5,
+        "change": -39.139999999999986,
+        "changePercent": -20.02046035805626,
         "marketCap": null,
-        "marketTime": 1798095850,
+        "marketTime": 1798182256,
         "display": {
-          "price": "¥161.80",
-          "changePercent": "-18.07%",
+          "price": "¥156.36",
+          "changePercent": "-20.02%",
           "marketCap": "暂无"
         }
       },
@@ -595,20 +595,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "EOPTOLINK",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 161.8,
-          "previousClose": 197.49,
-          "change": -35.69,
-          "changePercent": -18.071801103853357,
+          "price": 156.36,
+          "previousClose": 195.5,
+          "change": -39.139999999999986,
+          "changePercent": -20.02046035805626,
           "marketCap": null,
-          "marketTime": 1798095850,
+          "marketTime": 1798182256,
           "display": {
-            "price": "¥161.80",
-            "changePercent": "-18.07%",
+            "price": "¥156.36",
+            "changePercent": "-20.02%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -621,15 +621,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "SCC",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 178.41,
-        "previousClose": 217.34,
-        "change": -38.93000000000001,
-        "changePercent": -17.912027238428273,
+        "price": 173.44,
+        "previousClose": 212.86,
+        "change": -39.420000000000016,
+        "changePercent": -18.51921450718783,
         "marketCap": null,
-        "marketTime": 1798095897,
+        "marketTime": 1798182243,
         "display": {
-          "price": "¥178.41",
-          "changePercent": "-17.91%",
+          "price": "¥173.44",
+          "changePercent": "-18.52%",
           "marketCap": "暂无"
         }
       },
@@ -639,20 +639,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "SCC",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 178.41,
-          "previousClose": 217.34,
-          "change": -38.93000000000001,
-          "changePercent": -17.912027238428273,
+          "price": 173.44,
+          "previousClose": 212.86,
+          "change": -39.420000000000016,
+          "changePercent": -18.51921450718783,
           "marketCap": null,
-          "marketTime": 1798095897,
+          "marketTime": 1798182243,
           "display": {
-            "price": "¥178.41",
-            "changePercent": "-17.91%",
+            "price": "¥173.44",
+            "changePercent": "-18.52%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -665,15 +665,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "HDGF",
         "exchange": "Shenzhen",
         "currency": "CNY",
-        "price": 68.59,
-        "previousClose": 81.65,
-        "change": -13.060000000000002,
-        "changePercent": -15.995101041028784,
+        "price": 66.56,
+        "previousClose": 80.66,
+        "change": -14.099999999999994,
+        "changePercent": -17.4807835358294,
         "marketCap": null,
-        "marketTime": 1798095885,
+        "marketTime": 1798182261,
         "display": {
-          "price": "¥68.59",
-          "changePercent": "-16.00%",
+          "price": "¥66.56",
+          "changePercent": "-17.48%",
           "marketCap": "暂无"
         }
       },
@@ -683,20 +683,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "HDGF",
           "exchange": "Shenzhen",
           "currency": "CNY",
-          "price": 68.59,
-          "previousClose": 81.65,
-          "change": -13.060000000000002,
-          "changePercent": -15.995101041028784,
+          "price": 66.56,
+          "previousClose": 80.66,
+          "change": -14.099999999999994,
+          "changePercent": -17.4807835358294,
           "marketCap": null,
-          "marketTime": 1798095885,
+          "marketTime": 1798182261,
           "display": {
-            "price": "¥68.59",
-            "changePercent": "-16.00%",
+            "price": "¥66.56",
+            "changePercent": "-17.48%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -709,15 +709,15 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
         "shortName": "FOXCONN INDUSTRIAL INTERNET CO ",
         "exchange": "Shanghai",
         "currency": "CNY",
-        "price": 36.65,
-        "previousClose": 38.38,
-        "change": -1.730000000000004,
-        "changePercent": -4.5075560187597805,
+        "price": 35.36,
+        "previousClose": 38.99,
+        "change": -3.6300000000000026,
+        "changePercent": -9.31007950756605,
         "marketCap": null,
-        "marketTime": 1798095601,
+        "marketTime": 1798182000,
         "display": {
-          "price": "¥36.65",
-          "changePercent": "-4.51%",
+          "price": "¥35.36",
+          "changePercent": "-9.31%",
           "marketCap": "暂无"
         }
       },
@@ -727,20 +727,20 @@ window.BAMBOO_LENS_MARKET_SNAPSHOT = {
           "shortName": "FOXCONN INDUSTRIAL INTERNET CO ",
           "exchange": "Shanghai",
           "currency": "CNY",
-          "price": 36.65,
-          "previousClose": 38.38,
-          "change": -1.730000000000004,
-          "changePercent": -4.5075560187597805,
+          "price": 35.36,
+          "previousClose": 38.99,
+          "change": -3.6300000000000026,
+          "changePercent": -9.31007950756605,
           "marketCap": null,
-          "marketTime": 1798095601,
+          "marketTime": 1798182000,
           "display": {
-            "price": "¥36.65",
-            "changePercent": "-4.51%",
+            "price": "¥35.36",
+            "changePercent": "-9.31%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-24T18:07:45Z",
+      "updatedAt": "2026-12-25T18:06:54Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     }
