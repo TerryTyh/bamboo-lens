@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_EVENT_STORE = {
-  "generated_at": "2026-12-25T18:06:48",
+  "generated_at": "2026-12-28T21:51:38",
   "companies": {
     "nvidia": {
       "name": "NVIDIA",
@@ -4707,6 +4707,21 @@ window.BAMBOO_LENS_EVENT_STORE = {
           "source_excerpt": "",
           "source_body": "",
           "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/gevernova__20261013-183858__www.gevernova.com_investors_events.html"
+        },
+        {
+          "title": "GE Vernova Hosts ‘Innovators Play Land’ in Bengaluru, Announces Local Grants to Inspire and Train Next Generation Innovators in India",
+          "date": "2026-12-01",
+          "fetched_at": "20261228-214822",
+          "type": "官方候选",
+          "fact": "日期：2026-12-01；标题：GE Vernova Hosts ‘Innovators Play Land’ in Bengaluru, Announces Local Grants to Inspire and Train Next Generation Innovators in India；来源：https://www.gevernova.com/news/press-releases",
+          "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+          "action": "加入待研判队列",
+          "priority": "候选",
+          "sort_key": 20261201,
+          "source_url": "https://www.gevernova.com/news/press-releases",
+          "source_excerpt": "",
+          "source_body": "",
+          "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/gevernova__20261228-214822__www.gevernova.com_news_press-releases.html"
         }
       ]
     },

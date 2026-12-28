@@ -1,5 +1,5 @@
 window.BAMBOO_LENS_CANDIDATES = {
-  "generated_at": "2026-12-25T18:06:47",
+  "generated_at": "2026-12-28T21:51:38",
   "companies": {
     "nvidia": [
       {
@@ -5042,6 +5042,29 @@ window.BAMBOO_LENS_CANDIDATES = {
         "review_score": 6,
         "review_reason": "标题中包含财报、展望、技术路线、客户合作或交易等投资相关信号，值得打开原文判断是否升级。",
         "read_next": "优先读原文里的收入、利润率、指引、现金流和管理层口径；够具体后再升级为正式事件。"
+      },
+      {
+        "title": "GE Vernova Hosts ‘Innovators Play Land’ in Bengaluru, Announces Local Grants to Inspire and Train Next Generation Innovators in India",
+        "date": "2026-12-01",
+        "fetched_at": "20261228-214822",
+        "type": "官方候选",
+        "fact": "日期：2026-12-01；标题：GE Vernova Hosts ‘Innovators Play Land’ in Bengaluru, Announces Local Grants to Inspire and Train Next Generation Innovators in India；来源：https://www.gevernova.com/news/press-releases",
+        "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+        "action": "加入待研判队列",
+        "priority": "候选",
+        "sort_key": 20261201,
+        "source_url": "https://www.gevernova.com/news/press-releases",
+        "source_excerpt": "",
+        "source_body": "",
+        "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/gevernova__20261228-214822__www.gevernova.com_news_press-releases.html",
+        "company": "gevernova",
+        "company_name": "GE Vernova",
+        "candidate_status": "archived",
+        "status_label": "先存档",
+        "review_lane": "低优先级",
+        "review_score": 3,
+        "review_reason": "当前信号不足以进入优先研判；先保存来源，避免把普通新闻包装成投资事件。",
+        "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。"
       }
     ],
     "luxshare": [

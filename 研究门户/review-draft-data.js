@@ -1,12 +1,12 @@
 window.BAMBOO_LENS_REVIEW_DRAFTS = {
-  "generated_at": "2026-12-25T18:06:48",
+  "generated_at": "2026-12-28T21:51:38",
   "summary": {
-    "total": 14,
+    "total": 15,
     "companies": 3,
-    "with_source_body": 9,
+    "with_source_body": 10,
     "suppressed_count": 0,
     "readiness_counts": {
-      "ready_for_deep_review": 9,
+      "ready_for_deep_review": 10,
       "needs_source": 5
     },
     "priority_batch": [
@@ -113,28 +113,29 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
         }
       },
       {
-        "draft_id": "auto-nvidia-vera-delivers-the-best-of-both-worlds-highest-throughput-and-fastest-agents",
-        "company": "nvidia",
-        "company_name": "NVIDIA",
-        "title": "Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents",
-        "date": "2026-11-05",
-        "score": 12,
-        "readiness_score": 28,
-        "investment_signal_score": 10,
+        "draft_id": "auto-tsmc-tsmc-october-2026-revenue-report",
+        "company": "tsmc",
+        "company_name": "TSMC",
+        "title": "TSMC October 2026 Revenue Report",
+        "date": "2026-11-10",
+        "score": 10,
+        "readiness_score": 30,
+        "investment_signal_score": 8,
         "readiness_lane": "ready_for_deep_review",
         "readiness_label": "优先深读",
         "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
         "promotion_blockers": [],
-        "source_url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
-        "portal_doc": "./docs/review-drafts/auto-nvidia-vera-delivers-the-best-of-both-worlds-highest-throughput-and-fastest-agents.md",
+        "source_url": "https://pr.tsmc.com/english/news/3349",
+        "portal_doc": "./docs/review-drafts/auto-tsmc-tsmc-october-2026-revenue-report.md",
         "has_source_body": true,
         "company_page_writeback": {
           "targets": [
             "最新动态",
+            "财务地图",
             "当前结论",
-            "跟踪重点"
+            "估值模型"
           ],
-          "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+          "guidance": "若原文包含收入、利润率、现金流、指引或管理层口径，正式事件入库后必须同步更新公司主页的财务地图和估值/动作判断。"
         }
       }
     ]
@@ -510,6 +511,32 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
         ],
         "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
       }
+    },
+    "tsmc::tsmc october 2026 revenue report": {
+      "draft_id": "auto-tsmc-tsmc-october-2026-revenue-report",
+      "company": "tsmc",
+      "company_name": "TSMC",
+      "title": "TSMC October 2026 Revenue Report",
+      "date": "2026-11-10",
+      "score": 10,
+      "readiness_score": 30,
+      "investment_signal_score": 8,
+      "readiness_lane": "ready_for_deep_review",
+      "readiness_label": "优先深读",
+      "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+      "promotion_blockers": [],
+      "source_url": "https://pr.tsmc.com/english/news/3349",
+      "portal_doc": "./docs/review-drafts/auto-tsmc-tsmc-october-2026-revenue-report.md",
+      "has_source_body": true,
+      "company_page_writeback": {
+        "targets": [
+          "最新动态",
+          "财务地图",
+          "当前结论",
+          "估值模型"
+        ],
+        "guidance": "若原文包含收入、利润率、现金流、指引或管理层口径，正式事件入库后必须同步更新公司主页的财务地图和估值/动作判断。"
+      }
     }
   },
   "companies": {
@@ -801,6 +828,32 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
         }
       },
       {
+        "draft_id": "auto-tsmc-tsmc-october-2026-revenue-report",
+        "company": "tsmc",
+        "company_name": "TSMC",
+        "title": "TSMC October 2026 Revenue Report",
+        "date": "2026-11-10",
+        "score": 10,
+        "readiness_score": 30,
+        "investment_signal_score": 8,
+        "readiness_lane": "ready_for_deep_review",
+        "readiness_label": "优先深读",
+        "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+        "promotion_blockers": [],
+        "source_url": "https://pr.tsmc.com/english/news/3349",
+        "portal_doc": "./docs/review-drafts/auto-tsmc-tsmc-october-2026-revenue-report.md",
+        "has_source_body": true,
+        "company_page_writeback": {
+          "targets": [
+            "最新动态",
+            "财务地图",
+            "当前结论",
+            "估值模型"
+          ],
+          "guidance": "若原文包含收入、利润率、现金流、指引或管理层口径，正式事件入库后必须同步更新公司主页的财务地图和估值/动作判断。"
+        }
+      },
+      {
         "draft_id": "auto-tsmc-quarterly-results",
         "company": "tsmc",
         "company_name": "TSMC",
@@ -992,6 +1045,32 @@ window.BAMBOO_LENS_REVIEW_DRAFTS = {
           "跟踪重点"
         ],
         "guidance": "正式事件入库后，应判断是否改变当前结论、业务地图、财务地图、估值模型或跟踪重点。"
+      }
+    },
+    {
+      "draft_id": "auto-tsmc-tsmc-october-2026-revenue-report",
+      "company": "tsmc",
+      "company_name": "TSMC",
+      "title": "TSMC October 2026 Revenue Report",
+      "date": "2026-11-10",
+      "score": 10,
+      "readiness_score": 30,
+      "investment_signal_score": 8,
+      "readiness_lane": "ready_for_deep_review",
+      "readiness_label": "优先深读",
+      "review_batch_reason": "已有较长可读正文，候选分数也足够高，适合作为下一批正式事件研判对象。",
+      "promotion_blockers": [],
+      "source_url": "https://pr.tsmc.com/english/news/3349",
+      "portal_doc": "./docs/review-drafts/auto-tsmc-tsmc-october-2026-revenue-report.md",
+      "has_source_body": true,
+      "company_page_writeback": {
+        "targets": [
+          "最新动态",
+          "财务地图",
+          "当前结论",
+          "估值模型"
+        ],
+        "guidance": "若原文包含收入、利润率、现金流、指引或管理层口径，正式事件入库后必须同步更新公司主页的财务地图和估值/动作判断。"
       }
     },
     {
