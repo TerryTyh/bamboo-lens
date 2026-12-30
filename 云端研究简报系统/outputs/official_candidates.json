@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:25:28",
+  "generated_at": "2026-12-30T23:27:17",
   "companies": {
     "nvidia": [
       {
@@ -5387,6 +5387,21 @@
         "source_excerpt": "",
         "source_body": "",
         "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/shennan__20261223-182437__money.finance.sina.com.cn_corp_go.php_vCB_AllBulletin_stockid_002916.phtml_ftype_lsgg.html"
+      },
+      {
+        "title": "深南电路：关于使用部分闲置募集资金进行现金管理并以协定存款方式存放募集资金的公告",
+        "date": "2026-12-31",
+        "fetched_at": "20261230-232340",
+        "type": "官方候选",
+        "fact": "日期：2026-12-31；标题：深南电路：关于使用部分闲置募集资金进行现金管理并以协定存款方式存放募集资金的公告；来源：https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
+        "judgment": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+        "action": "加入待研判队列",
+        "priority": "候选",
+        "sort_key": 20261231,
+        "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002916.phtml?ftype=lsgg",
+        "source_excerpt": "",
+        "source_body": "",
+        "source_file": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/shennan__20261230-232340__money.finance.sina.com.cn_corp_go.php_vCB_AllBulletin_stockid_002916.phtml_ftype_lsgg.html"
       }
     ],
     "wus": [
