@@ -1,6 +1,6 @@
 window.BAMBOO_LENS_DECISION_QUEUE = {
-  "generated_at": "2026-12-30T23:27:17",
-  "source_generated_at": "2026-12-30T23:27:17",
+  "generated_at": "2026-12-31T19:16:37",
+  "source_generated_at": "2026-12-31T19:16:37",
   "items": [
     {
       "company": "constellation",
@@ -2379,6 +2379,24 @@ window.BAMBOO_LENS_DECISION_QUEUE = {
       "score": 8
     },
     {
+      "company": "eoptolink",
+      "company_name": "新易盛",
+      "source_type": "official_candidate",
+      "stage": "待读原文",
+      "title": "新易盛：关于回购股份实施结果暨股份变动的公告",
+      "date": "2026-12-31",
+      "type": "官方候选",
+      "priority": "候选",
+      "decision_action": "进入研判队列",
+      "why": "这是云端从官方页面自动抓到的候选更新，需进一步研判后再升级为正式研究事件。",
+      "read_next": "先打开官方来源阅读全文，提取事实和数字；如果只有标题或营销话术，就保留候选不升级。",
+      "source_url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300502.phtml",
+      "source_doc": "/home/runner/work/bamboo-lens/bamboo-lens/云端研究简报系统/outputs/snapshots/eoptolink__20261231-191404__money.finance.sina.com.cn_corp_go.php_vCB_AllBulletin_stockid_300502.phtml.html",
+      "event_index": null,
+      "sort_key": 20261231,
+      "score": 7
+    },
+    {
       "company": "wus",
       "company_name": "沪电股份",
       "source_type": "official_candidate",
@@ -3550,9 +3568,9 @@ window.BAMBOO_LENS_DECISION_QUEUE = {
     }
   ],
   "summary": {
-    "total": 197,
+    "total": 198,
     "formal_events": 89,
-    "official_candidates": 108,
+    "official_candidates": 109,
     "companies": 12
   }
 };
