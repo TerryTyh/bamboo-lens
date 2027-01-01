@@ -1,6 +1,6 @@
 window.BAMBOO_LENS_DECISION_IMPACT = {
-  "generated_at": "2026-12-31T19:16:37",
-  "source_generated_at": "2026-12-31T19:16:37",
+  "generated_at": "2027-01-01T19:16:52",
+  "source_generated_at": "2027-01-01T19:16:51",
   "items": [
     {
       "company": "fii",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:16:44Z",
+  "generated_at": "2027-01-01T19:16:57Z",
   "source": "https://query1.finance.yahoo.com/v7/finance/quote / https://query1.finance.yahoo.com/v8/finance/chart / https://hq.sinajs.cn/list=",
   "warnings": [
     "Yahoo quote fetch failed, falling back to chart API: HTTP Error 401: Unauthorized"
@@ -15,15 +15,15 @@
         "shortName": "NVIDIA Corporation",
         "exchange": "NasdaqGS",
         "currency": "USD",
-        "price": 134.17,
+        "price": 134.85,
         "previousClose": 140.81,
-        "change": -6.640000000000015,
-        "changePercent": -4.715574177970325,
+        "change": -5.960000000000008,
+        "changePercent": -4.232653930828782,
         "marketCap": null,
-        "marketTime": 1798744602,
+        "marketTime": 1798750800,
         "display": {
-          "price": "US$134.17",
-          "changePercent": "-4.72%",
+          "price": "US$134.85",
+          "changePercent": "-4.23%",
           "marketCap": "暂无"
         }
       },
@@ -33,20 +33,20 @@
           "shortName": "NVIDIA Corporation",
           "exchange": "NasdaqGS",
           "currency": "USD",
-          "price": 134.17,
+          "price": 134.85,
           "previousClose": 140.81,
-          "change": -6.640000000000015,
-          "changePercent": -4.715574177970325,
+          "change": -5.960000000000008,
+          "changePercent": -4.232653930828782,
           "marketCap": null,
-          "marketTime": 1798744602,
+          "marketTime": 1798750800,
           "display": {
-            "price": "US$134.17",
-            "changePercent": "-4.72%",
+            "price": "US$134.85",
+            "changePercent": "-4.23%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -94,20 +94,20 @@
           "shortName": "Taiwan Semiconductor Manufactur",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 337.38,
+          "price": 339.09,
           "previousClose": 349.85,
-          "change": -12.470000000000027,
-          "changePercent": -3.564384736315571,
+          "change": -10.760000000000048,
+          "changePercent": -3.075603830212962,
           "marketCap": null,
-          "marketTime": 1798744601,
+          "marketTime": 1798750802,
           "display": {
-            "price": "US$337.38",
-            "changePercent": "-3.56%",
+            "price": "US$339.09",
+            "changePercent": "-3.08%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -120,15 +120,15 @@
         "shortName": "Microsoft Corporation",
         "exchange": "NasdaqGS",
         "currency": "USD",
-        "price": 455.345,
+        "price": 457.31,
         "previousClose": 460.21,
-        "change": -4.864999999999952,
-        "changePercent": -1.0571260946089724,
+        "change": -2.8999999999999773,
+        "changePercent": -0.6301471067556067,
         "marketCap": null,
-        "marketTime": 1798744593,
+        "marketTime": 1798750801,
         "display": {
-          "price": "US$455.35",
-          "changePercent": "-1.06%",
+          "price": "US$457.31",
+          "changePercent": "-0.63%",
           "marketCap": "暂无"
         }
       },
@@ -138,20 +138,20 @@
           "shortName": "Microsoft Corporation",
           "exchange": "NasdaqGS",
           "currency": "USD",
-          "price": 455.345,
+          "price": 457.31,
           "previousClose": 460.21,
-          "change": -4.864999999999952,
-          "changePercent": -1.0571260946089724,
+          "change": -2.8999999999999773,
+          "changePercent": -0.6301471067556067,
           "marketCap": null,
-          "marketTime": 1798744593,
+          "marketTime": 1798750801,
           "display": {
-            "price": "US$455.35",
-            "changePercent": "-1.06%",
+            "price": "US$457.31",
+            "changePercent": "-0.63%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -199,20 +199,20 @@
           "shortName": "Alibaba Group Holding Limited",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 81.84,
+          "price": 82.19,
           "previousClose": 85.12,
-          "change": -3.280000000000001,
-          "changePercent": -3.8533834586466176,
+          "change": -2.930000000000007,
+          "changePercent": -3.4421992481203083,
           "marketCap": null,
-          "marketTime": 1798744599,
+          "marketTime": 1798750936,
           "display": {
-            "price": "US$81.84",
-            "changePercent": "-3.85%",
+            "price": "US$82.19",
+            "changePercent": "-3.44%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -256,7 +256,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -269,15 +269,15 @@
         "shortName": "GE Vernova Inc.",
         "exchange": "NYSE",
         "currency": "USD",
-        "price": 793.73,
+        "price": 796.68,
         "previousClose": 814.77,
-        "change": -21.039999999999964,
-        "changePercent": -2.5823238459933435,
+        "change": -18.090000000000032,
+        "changePercent": -2.2202584778526493,
         "marketCap": null,
-        "marketTime": 1798744590,
+        "marketTime": 1798750802,
         "display": {
-          "price": "US$793.73",
-          "changePercent": "-2.58%",
+          "price": "US$796.68",
+          "changePercent": "-2.22%",
           "marketCap": "暂无"
         }
       },
@@ -287,20 +287,20 @@
           "shortName": "GE Vernova Inc.",
           "exchange": "NYSE",
           "currency": "USD",
-          "price": 793.73,
+          "price": 796.68,
           "previousClose": 814.77,
-          "change": -21.039999999999964,
-          "changePercent": -2.5823238459933435,
+          "change": -18.090000000000032,
+          "changePercent": -2.2202584778526493,
           "marketCap": null,
-          "marketTime": 1798744590,
+          "marketTime": 1798750802,
           "display": {
-            "price": "US$793.73",
-            "changePercent": "-2.58%",
+            "price": "US$796.68",
+            "changePercent": "-2.22%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -344,7 +344,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -357,15 +357,15 @@
         "shortName": "Constellation Energy Corporatio",
         "exchange": "NasdaqGS",
         "currency": "USD",
-        "price": 267.05,
+        "price": 267.2,
         "previousClose": 281.66,
-        "change": -14.610000000000014,
-        "changePercent": -5.18710502023717,
+        "change": -14.460000000000036,
+        "changePercent": -5.133849321877453,
         "marketCap": null,
-        "marketTime": 1798744586,
+        "marketTime": 1798750800,
         "display": {
-          "price": "US$267.05",
-          "changePercent": "-5.19%",
+          "price": "US$267.20",
+          "changePercent": "-5.13%",
           "marketCap": "暂无"
         }
       },
@@ -375,20 +375,20 @@
           "shortName": "Constellation Energy Corporatio",
           "exchange": "NasdaqGS",
           "currency": "USD",
-          "price": 267.05,
+          "price": 267.2,
           "previousClose": 281.66,
-          "change": -14.610000000000014,
-          "changePercent": -5.18710502023717,
+          "change": -14.460000000000036,
+          "changePercent": -5.133849321877453,
           "marketCap": null,
-          "marketTime": 1798744586,
+          "marketTime": 1798750800,
           "display": {
-            "price": "US$267.05",
-            "changePercent": "-5.19%",
+            "price": "US$267.20",
+            "changePercent": "-5.13%",
             "marketCap": "暂无"
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -432,7 +432,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -476,7 +476,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -520,7 +520,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -564,7 +564,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -608,7 +608,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -652,7 +652,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -696,7 +696,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     },
@@ -740,7 +740,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T19:16:44Z",
+      "updatedAt": "2027-01-01T19:16:57Z",
       "source": "https://query1.finance.yahoo.com/v7/finance/quote",
       "stale": false
     }
